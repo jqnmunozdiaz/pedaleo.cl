@@ -5147,6 +5147,36 @@
     "geo": "commune"
   },
   {
+    "id": "52-ascension-nevados-de-chillan-2026",
+    "name": "52° Ascensión Nevados de Chillán",
+    "date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "XVI",
+    "region_name": "Ñuble",
+    "commune": "Chillán",
+    "location": "Chillán, Región Ñuble",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://bikerace.cl/evento?id=3675",
+    "registration_url": "https://bikerace.cl/evento?id=3675",
+    "description": "52° Ascensión Nevados de Chillán. bike.",
+    "featured": false,
+    "source": "ciclismochile",
+    "lat": -36.6066,
+    "lng": -72.1034,
+    "geo": "commune"
+  },
+  {
     "id": "brevet-intercomunal-2026",
     "name": "BREVET intercomunal",
     "date": "2026-12-20",
@@ -6086,6 +6116,37 @@
     "url": "https://www.refugiokurileufu.com/proximos-eventos/",
     "registration_url": "https://www.refugiokurileufu.com/proximos-eventos/",
     "description": "Más pronto info",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -39.85,
+    "lng": -72.8333,
+    "geo": "commune"
+  },
+  {
+    "id": "copa-cascadas-lagos-y-cordillera-4-2027",
+    "name": "Copa Cascadas Lagos y Cordillera #4",
+    "date": "2027-02-28",
+    "end_date": "2027-02-28",
+    "disciplines": [
+      "MTB",
+      "Gravel"
+    ],
+    "region": "X",
+    "region_name": "Los Lagos",
+    "commune": "Las Cascadas",
+    "location": "Las Cascadas, Región Los Lagos",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Bicineta / Organización Local",
+    "url": "https://www.praxisport.cl/producto/campeonato-copa-cascadas-lagosycordilleras",
+    "registration_url": "https://www.praxisport.cl/producto/campeonato-copa-cascadas-lagosycordilleras",
+    "description": "Nuevo campeonato 4 fechas. Premios en efectivo y muchas sorpresas",
     "featured": false,
     "source": "bicineta",
     "lat": -39.85,
