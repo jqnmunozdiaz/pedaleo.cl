@@ -5881,6 +5881,36 @@
     "geo": "commune"
   },
   {
+    "id": "brevet-400-de-mar-a-bosque-de-quilin-2027",
+    "name": "BREVET 400 DE MAR A BOSQUE DE QUILIN",
+    "date": "2027-02-06",
+    "end_date": "2027-02-07",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "400 km"
+    ],
+    "distance_min_km": 400.0,
+    "distance_max_km": 400.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://welcu.com/ciclismoenvaldivia/brm400demarabosquedequilin",
+    "registration_url": "https://welcu.com/ciclismoenvaldivia/brm400demarabosquedequilin",
+    "description": "BREVET 400 DE MAR A BOSQUE DE QUILIN. Ciclismo.",
+    "featured": false,
+    "source": "ciclismochile",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
     "id": "bikepacking-odisea-caleta-condor-2-2027",
     "name": "Bikepacking Odisea Caleta Cóndor 2",
     "date": "2027-02-10",
@@ -6183,6 +6213,37 @@
     "source": "bicineta",
     "lat": -41.3195,
     "lng": -72.9854,
+    "geo": "commune"
+  },
+  {
+    "id": "rally-iloca-2027",
+    "name": "Rally Iloca 2027",
+    "date": "2027-03-06",
+    "end_date": "2027-03-06",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "VII",
+    "region_name": "Maule",
+    "commune": "Iloca",
+    "location": "Iloca, Región Maule",
+    "distances": [
+      "120 km",
+      "80 km"
+    ],
+    "distance_min_km": 80.0,
+    "distance_max_km": 120.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Iloca MTB Y Gravel",
+    "url": "https://guca.cl/att_tickets/public/e/854/rally-iloca-2027",
+    "registration_url": "https://guca.cl/att_tickets/public/e/854/rally-iloca-2027",
+    "description": "Te invitamos a vivir la cuarta versión de Rally Iloca, un evento dedicado al gravel que recorre caminos rurales y forestales del sector, entre paisajes costeros y vistas únicas del litoral. Una experiencia para desafiar tus límites, disfrutar del ciclismo y compartir con otros corredores, promoviendo el respeto por el medio ambiente y las comunidades del territorio.",
+    "featured": false,
+    "source": "guca",
+    "lat": -34.9333,
+    "lng": -72.1833,
     "geo": "commune"
   },
   {
