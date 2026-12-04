@@ -4617,6 +4617,36 @@
     "geo": "commune"
   },
   {
+    "id": "1er-social-ride-gfc-2027-cube-2026",
+    "name": "1er Social Ride GFC 2027 - CUBE",
+    "date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Vitacura",
+    "location": "Vitacura, Región Metropolitana",
+    "distances": [
+      "80 km"
+    ],
+    "distance_min_km": 80.0,
+    "distance_max_km": 80.0,
+    "elevation_gain_m": 1300,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://welcu.com/epic-rides-chile-spa/1er-social-ride-gfc-2027-cube",
+    "registration_url": "https://welcu.com/epic-rides-chile-spa/1er-social-ride-gfc-2027-cube",
+    "description": "1er Social Ride GFC 2027 - CUBE. Ciclismo.",
+    "featured": false,
+    "source": "ciclismochile",
+    "lat": -33.38711,
+    "lng": -70.57645,
+    "geo": "geocoded"
+  },
+  {
     "id": "brevet-400-2026",
     "name": "Brevet 400",
     "date": "2026-12-12",
@@ -5295,6 +5325,34 @@
     "lat": -33.0472,
     "lng": -71.6127,
     "geo": "commune"
+  },
+  {
+    "id": "11-desafio-mtb-pemuco-2026",
+    "name": "11° DESAFÍO MTB PEMUCO 2026",
+    "date": "2026-12-27",
+    "end_date": "2026-12-27",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": null,
+    "region_name": null,
+    "commune": "Pemuco",
+    "location": "Pemuco",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "MTB PEMUCO",
+    "url": "https://guca.cl/att_tickets/public/e/855/110-desafio-mtb-pemuco-2026",
+    "registration_url": "https://guca.cl/att_tickets/public/e/855/110-desafio-mtb-pemuco-2026",
+    "description": "El Club de Ciclismo MTB Pemuco se encuentra organizando una competencia de Ciclismo Montaña denominada “11° DESAFÍO MTB PEMUCO 2026” en la que se busca posicionar el nombre de Pemuco como una de las ciudades preocupadas por el deporte y actividades recreativas, motivando la participación y práctica de este. Desarrollado en la comuna, un evento deportivo de primer nivel y un atractivo panorama, el cual se llevar a cabo en entornos de nuestra ciudad, dejando en evidencia parte de los paisajes más…",
+    "featured": false,
+    "source": "guca",
+    "location_unverified": true
   },
   {
     "id": "bikepacking-odisea-caleta-condor-2027",
