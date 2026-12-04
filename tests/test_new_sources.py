@@ -3,9 +3,11 @@ Tests for the Tusdesafios and CiclismoChile scrapers and for the dead-link filte
 Run from the project root:  python -m unittest discover -s tests -v
 """
 
+import io
 import os
 import sys
 import unittest
+from contextlib import redirect_stdout
 from unittest import mock
 
 import requests
@@ -33,13 +35,17 @@ class RegionOrderTests(unittest.TestCase):
 
 
 class TusdesafiosTests(unittest.TestCase):
-    LIST = """
-    <a class="event-card" href="/events/ruta-tour-maule-2026"><div class="event-body">
-      <div class="event-sport">Ciclismo Ruta</div><div class="event-name">Ruta Tour Maule</div>
-      <div class="event-tags"><span class="event-tag">400K</span></div>
-      <div class="event-location">R. del Maule</div></div></a>
-    <a class="event-card" href="/ads/other"><div class="event-name">Not an event</div></a>
-    """
+    # /explorar/data JSON (the list pages are drawn from it since the December 2026 redesign)
+    LIST = {
+        "events": [
+            {"id": 1, "slug": "ruta-tour-maule-2026", "name": "Ruta Tour Maule", "date": "2026-10-15", "end": "2026-10-18",
+             "sport": {"name": "Ciclismo Ruta", "slug": "ciclismo-ruta"}, "region": "R. del Maule", "tags": ["400K"],
+             "canceled": False},
+            {"id": 2, "slug": "", "name": "Not an event"},
+        ],
+        "page": 1,
+        "has_more": False,
+    }
 
     DETAIL = """
     <html><head><script type="application/ld+json">
@@ -55,8 +61,8 @@ class TusdesafiosTests(unittest.TestCase):
     """
 
     def card(self):
-        cards = TusdesafiosScraper().parse_cards(BeautifulSoup(self.LIST, "html.parser"), "Ruta")
-        self.assertEqual(len(cards), 1)  # the non-event link is ignored
+        cards = TusdesafiosScraper().parse_api_events(self.LIST, "Ruta")
+        self.assertEqual(len(cards), 1)  # the entry without a slug is ignored
         return cards[0]
 
     def parse(self, html=None):
@@ -81,10 +87,53 @@ class TusdesafiosTests(unittest.TestCase):
         self.assertEqual(self.parse(html)["registration_url"], "https://tusdesafios.com/events/ruta-tour-maule-2026")
 
     def test_missing_date_is_skipped(self):
-        self.assertIsNone(self.parse(self.DETAIL.replace('"startDate":"2026-10-15T09:00:00Z",', "")))
+        card = dict(self.card(), date="", end="")  # no date in the list either
+        html = self.DETAIL.replace('"startDate":"2026-10-15T09:00:00Z",', "")
+        self.assertIsNone(TusdesafiosScraper().parse_detail(BeautifulSoup(html, "html.parser"), card, "https://tusdesafios.com/x"))
 
     def test_foreign_country_is_skipped(self):
         self.assertIsNone(self.parse(self.DETAIL.replace('"addressCountry":"CL"', '"addressCountry":"AR"')))
+
+    # Race page after the December 2026 redesign: SportsEvent, no endDate, link in offers.url
+    REDESIGN = """
+    <html><head><script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"SportsEvent","name":"Ruta Tour Maule",
+     "startDate":"2026-10-15T09:00:00","eventStatus":"https://schema.org/EventScheduled",
+     "location":{"@type":"Place","name":"Talca",
+       "address":{"@type":"PostalAddress","addressRegion":"R. del Maule","addressCountry":"CL"}},
+     "description":"Tour exclusivo de mas de 400 km...",
+     "offers":{"@type":"Offer","url":"https://guca.cl/e/830/ruta-tour-maule?utm_source=tusdesafios&utm_medium=inscripcion"}}
+    </script></head><body>
+      <div class="rc-prose"><p>Un tour de 400 km con 6.000 metros de ascenso acumulado.</p></div>
+      <a href="https://guca.cl/e/830/ruta-tour-maule?utm_source=tusdesafios&amp;utm_medium=inscripcion"
+         class="btn rc-btn-main" data-track-kind="inscripcion_click">Ver inscripciones</a>
+    </body></html>
+    """
+
+    def test_redesigned_page_uses_offer_link_list_dates_and_full_text(self):
+        ev = self.parse(self.REDESIGN)
+        self.assertEqual((ev["date"], ev["end_date"], ev["region"]), ("2026-10-15", "2026-10-18", "VII"))
+        self.assertEqual(ev["registration_url"], "https://guca.cl/e/830/ruta-tour-maule")
+        self.assertEqual(ev["elevation_gain_m"], 6000)
+        self.assertEqual(ev["status"], "open")
+
+    def test_redesigned_page_link_button_is_used_without_offer(self):
+        html = self.REDESIGN.replace('"offers":{"@type":"Offer","url":"https://guca.cl/e/830/ruta-tour-maule?utm_source=tusdesafios&utm_medium=inscripcion"}', '"x":1')
+        self.assertEqual(self.parse(html)["registration_url"], "https://guca.cl/e/830/ruta-tour-maule")
+
+    def test_cancelled_race_is_marked(self):
+        html = self.REDESIGN.replace("EventScheduled", "EventCancelled")
+        self.assertEqual(self.parse(html)["status"], "cancelled")
+
+    def test_api_pages_are_followed_until_has_more_is_false(self):
+        scraper = TusdesafiosScraper()
+        page1 = dict(self.LIST, has_more=True)
+        page2 = {"events": [dict(self.LIST["events"][0], slug="otra-2026", name="Otra")], "has_more": False}
+        responses = [mock.Mock(status_code=200, json=mock.Mock(return_value=p)) for p in (page1, page2)]
+        with mock.patch.object(scraper.session, "get", side_effect=responses) as get:
+            cards = scraper.fetch_section("ciclismo-ruta", "Ruta")
+        self.assertEqual([c["href"] for c in cards], ["/events/ruta-tour-maule-2026", "/events/otra-2026"])
+        self.assertEqual(get.call_args_list[1].kwargs["params"], {"deporte": "ciclismo-ruta", "page": 2})
 
     def test_region_falls_back_to_the_region_text(self):
         html = self.DETAIL.replace("Talca, Iloca, Santa Cruz", "Parque Sin Nombre")
@@ -200,8 +249,11 @@ class LinkCheckTests(unittest.TestCase):
     def test_mass_failure_is_treated_as_a_network_problem(self):
         many = [make_event(id=f"e{i}", url=f"https://dead.cl/{i}", registration_url=f"https://dead.cl/{i}", date="2099-01-01", end_date="2099-01-01")
                 for i in range(10)]
-        kept, removed, _ = link_check.filter_dead_links(many, today="2026-10-13", checker=self.checker)
+        out = io.StringIO()
+        with redirect_stdout(out):  # keep its ::warning out of the Actions annotations
+            kept, removed, _ = link_check.filter_dead_links(many, today="2026-10-13", checker=self.checker)
         self.assertEqual((len(kept), removed), (10, []))
+        self.assertIn("10 de 10 enlaces fallaron", out.getvalue())
 
     def test_server_errors_count_as_dead_after_retries(self):
         with mock.patch("link_check.requests.head", return_value=self.resp(500)), \
@@ -317,7 +369,7 @@ class ElevationTests(unittest.TestCase):
 
     def test_tusdesafios_uses_the_full_page_text_not_the_cut_description(self):
         html = TusdesafiosTests.DETAIL.replace("</body>", '<div class="show2-description"><p>Un tour de 400 km con 6.000 metros de ascenso acumulado.</p></div></body>')
-        card = TusdesafiosScraper().parse_cards(BeautifulSoup(TusdesafiosTests.LIST, "html.parser"), "Ruta")[0]
+        card = TusdesafiosScraper().parse_api_events(TusdesafiosTests.LIST, "Ruta")[0]
         ev = TusdesafiosScraper().parse_detail(BeautifulSoup(html, "html.parser"), card, "https://tusdesafios.com/events/x")
         self.assertEqual(ev["elevation_gain_m"], 6000)
 

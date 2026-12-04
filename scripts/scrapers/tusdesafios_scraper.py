@@ -2,8 +2,10 @@
 Scraper for Tusdesafios.com (calendario de carreras de Chile).
 
 The cycling sections (Ciclismo Ruta, Mountain Bike, Enduro/DH, Gravel, Ciclocross) list the
-races; each race page has structured data (schema.org Event) with the exact dates, the place
-and a link to the organizer's own site, which is what we use as the registration link.
+races. Since the December 2026 redesign the list pages are drawn by JavaScript from a JSON API
+(/explorar/data?deporte=<section>&page=N), which gives the name, dates, region and distances.
+Each race page has structured data (schema.org SportsEvent) with the place, the description and
+the organizer's own registration link (offers.url), which is what we use as the registration link.
 """
 
 import json
@@ -21,6 +23,8 @@ SECTIONS = [
     ("ciclocross", "Ciclocross"),
 ]
 MAX_DESCRIPTION = 500
+MAX_PAGES = 30  # 20 races per page; the biggest cycling section has ~35 races
+REGISTRATION_LABELS = ("inscripciones", "ver inscripciones", "inscribete", "inscríbete", "sitio oficial")
 
 
 class TusdesafiosScraper(BaseScraper):
@@ -33,16 +37,7 @@ class TusdesafiosScraper(BaseScraper):
     def fetch_events(self):
         cards: Dict[str, Dict] = {}
         for slug, discipline in SECTIONS:
-            try:
-                res = self.session.get(f"{self.base_url}/{slug}", timeout=20)
-                if res.status_code != 200:
-                    print(f"[tusdesafios_scraper] HTTP {res.status_code} en /{slug}")
-                    continue
-                soup = BeautifulSoup(res.text, "html.parser")
-            except Exception as e:
-                print(f"[tusdesafios_scraper] Error en /{slug}: {e}")
-                continue
-            for card in self.parse_cards(soup, discipline):
+            for card in self.fetch_section(slug, discipline):
                 known = cards.setdefault(card["href"], card)
                 if discipline not in known["disciplines"]:
                     known["disciplines"].append(discipline)  # same race listed in two sections
@@ -53,26 +48,48 @@ class TusdesafiosScraper(BaseScraper):
                 events[ev["id"]] = ev
         return list(events.values())
 
-    # ------------------------------------------------------------------ list page
+    # ------------------------------------------------------------------ list (JSON API)
+
+    def fetch_section(self, slug: str, discipline: str) -> List[Dict]:
+        cards: List[Dict] = []
+        for page in range(1, MAX_PAGES + 1):
+            try:
+                res = self.session.get(
+                    f"{self.base_url}/explorar/data",
+                    params={"deporte": slug, "page": page},
+                    headers={"Accept": "application/json"},
+                    timeout=20,
+                )
+                if res.status_code != 200:
+                    print(f"[tusdesafios_scraper] HTTP {res.status_code} en /explorar/data?deporte={slug}&page={page}")
+                    break
+                data = res.json()
+            except Exception as e:
+                print(f"[tusdesafios_scraper] Error en {slug} página {page}: {e}")
+                break
+            cards.extend(self.parse_api_events(data, discipline))
+            if not data.get("has_more"):
+                break
+        return cards
 
     @staticmethod
-    def _text(node, selector: str) -> str:
-        el = node.select_one(selector)
-        return el.get_text(" ", strip=True) if el else ""
-
-    def parse_cards(self, soup, discipline: str) -> List[Dict]:
+    def parse_api_events(data: Dict, discipline: str) -> List[Dict]:
         cards = []
-        for a in soup.select("a.event-card"):
-            href = a.get("href", "")
-            name = self._text(a, ".event-name")
-            if not href.startswith("/events/") or not name:
+        for item in (data or {}).get("events") or []:
+            slug = (item.get("slug") or "").strip()
+            name = (item.get("name") or "").strip()
+            if not slug or not name:
                 continue
+            sport = item.get("sport") or {}
             cards.append({
-                "href": href,
+                "href": f"/events/{slug}",
                 "name": name,
-                "sport": self._text(a, ".event-sport"),
-                "location": self._text(a, ".event-location"),
-                "tags": [t.get_text(" ", strip=True) for t in a.select(".event-tag")],
+                "sport": sport.get("name") or "",
+                "location": item.get("region") or "",
+                "tags": [str(t) for t in item.get("tags") or []],
+                "date": item.get("date") or "",
+                "end": item.get("end") or "",
+                "canceled": bool(item.get("canceled")),
                 "disciplines": [discipline],
             })
         return cards
@@ -100,25 +117,34 @@ class TusdesafiosScraper(BaseScraper):
                 continue
             items = data if isinstance(data, list) else [data]
             for item in items:
-                if isinstance(item, dict) and item.get("@type") == "Event":
+                # "Event" before the redesign, "SportsEvent" after it
+                if isinstance(item, dict) and str(item.get("@type", "")).endswith("Event"):
                     return item
         return {}
 
     @staticmethod
-    def _official_link(soup) -> str:
+    def _external(href: str) -> bool:
+        return bool(re.match(r"^https?://", href or "", re.IGNORECASE)) and "tusdesafios.com" not in href.lower()
+
+    @classmethod
+    def _official_link(cls, soup, data: Optional[Dict] = None) -> str:
+        offers = (data or {}).get("offers") or {}
+        for offer in offers if isinstance(offers, list) else [offers]:
+            href = (offer.get("url") or "").strip() if isinstance(offer, dict) else ""
+            if cls._external(href):
+                return href
         for a in soup.find_all("a", href=True):
-            label = a.get_text(" ", strip=True).lower()
+            label = a.get_text(" ", strip=True).lower().rstrip(" →>")
             href = a["href"].strip()
-            if label in ("inscripciones", "sitio oficial") and re.match(r"^https?://", href, re.IGNORECASE):
-                if "tusdesafios.com" not in href:
-                    return href
+            if (label in REGISTRATION_LABELS or a.get("data-track-kind") == "inscripcion_click") and cls._external(href):
+                return href
         return ""
 
     def parse_detail(self, soup, card: Dict, url: str) -> Optional[Dict]:
         data = self._event_jsonld(soup)
         # Dates come as "2026-10-15T09:00:00Z"; the day is what matters
-        start = (data.get("startDate") or "")[:10]
-        end = (data.get("endDate") or "")[:10] or start
+        start = (data.get("startDate") or card.get("date") or "")[:10]
+        end = (data.get("endDate") or card.get("end") or "")[:10] or start
         if not re.match(r"^\d{4}-\d{2}-\d{2}$", start):
             return None  # never invent a date
 
@@ -141,11 +167,11 @@ class TusdesafiosScraper(BaseScraper):
             description = description[:MAX_DESCRIPTION].rsplit(" ", 1)[0] + "…"
 
         # The page has the whole text; the structured-data description is cut short
-        body = soup.select_one(".show2-description")
+        body = soup.select_one(".rc-prose") or soup.select_one(".show2-description")
         full_text = body.get_text(" ", strip=True) if body else data.get("description") or ""
 
-        official = self._official_link(soup)
-        return self.build_event(
+        official = self._official_link(soup, data)
+        event = self.build_event(
             elevation_gain_m=extract_elevation(full_text),
             title=title,
             date=start,
@@ -158,3 +184,6 @@ class TusdesafiosScraper(BaseScraper):
             registration_url=official or url,
             description=description or f"{title}. {card['sport']}.",
         )
+        if card.get("canceled") or str(data.get("eventStatus", "")).endswith("EventCancelled"):
+            event["status"] = "cancelled"
+        return event
