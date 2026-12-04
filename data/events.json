@@ -4395,6 +4395,67 @@
     "geo": "commune"
   },
   {
+    "id": "antenazo-downhill-2026",
+    "name": "Antenazo Downhill",
+    "date": "2026-12-05",
+    "end_date": "2026-12-06",
+    "disciplines": [
+      "MTB",
+      "Enduro"
+    ],
+    "region": "VII",
+    "region_name": "Maule",
+    "commune": "Empedrado",
+    "location": "Empedrado, Región Maule",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/antenazo-downhill-2026",
+    "registration_url": "https://cronometrajeinstantaneo.com/inscripciones/antenazo-downhill",
+    "description": "Antenazo Downhill es una competencia de enduro/DH que se realiza el sábado 5 y domingo 6 de diciembre de 2026 en Empedrado, Región del Maule, Chile,...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -35.6,
+    "lng": -72.28,
+    "geo": "commune"
+  },
+  {
+    "id": "carrera-mtb-club-aleman-2026",
+    "name": "Carrera MTB Club Alemán",
+    "date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "V",
+    "region_name": "Valparaíso",
+    "commune": "Colegio Alemán San Felipe",
+    "location": "Colegio Alemán San Felipe, Región Valparaíso",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/carrera-mtb-club-aleman-2026",
+    "registration_url": "https://welcu.com/club-aleman/carrera-mtb-club-aleman",
+    "description": "Ven a la Carrera MTB Club Alemán 2026 El sábado 5 de diciembre de 2026, el Club Alemán de San Felipe organiza una emocionante jornada de Mountain Bike...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.0472,
+    "lng": -71.6127,
+    "geo": "commune"
+  },
+  {
     "id": "desafio-curarrehue-2026",
     "name": "Desafío Curarrehue",
     "date": "2026-12-05",
@@ -4461,6 +4522,37 @@
     "geo": "geocoded"
   },
   {
+    "id": "open-shimano-dh-latam-nevados-de-chillan-2026",
+    "name": "Open Shimano DH Latam Nevados de Chillán",
+    "date": "2026-12-05",
+    "end_date": "2026-12-06",
+    "disciplines": [
+      "MTB",
+      "Enduro"
+    ],
+    "region": "XVI",
+    "region_name": "Ñuble",
+    "commune": "Nevados de Chillán",
+    "location": "Nevados de Chillán, Región Ñuble",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/open-shimano-dh-latam-nevados-de-chillan-fecha-3-2026",
+    "registration_url": "https://welcu.com/nevadosdechillan/openshimano-2026",
+    "description": "Vive la adrenalina del Open Shimano DH Latam #3 El 5 y 6 de diciembre, el Bike Park Nevados de Chillán se transforma para recibir la gran final del...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -36.9067,
+    "lng": -71.4167,
+    "geo": "commune"
+  },
+  {
     "id": "outdoors-week-cerro-castillo-2026",
     "name": "Outdoors Week Cerro Castillo 2026",
     "date": "2026-12-05",
@@ -4490,6 +4582,40 @@
     "lat": -46.12262,
     "lng": -72.15437,
     "geo": "geocoded"
+  },
+  {
+    "id": "travesia-mountainbike-valle-y-parque-nacional-antuco-2026",
+    "name": "Travesía Mountainbike Valle y Parque Nacional Antuco",
+    "date": "2026-12-05",
+    "end_date": "2026-12-06",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "VIII",
+    "region_name": "Biobío",
+    "commune": "Plaza de Armas de Antuco",
+    "location": "Plaza de Armas de Antuco, Región Biobío",
+    "distances": [
+      "30 km",
+      "22 km",
+      "15 km",
+      "12 km",
+      "3 km"
+    ],
+    "distance_min_km": 3.0,
+    "distance_max_km": 30.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/travesia-mountainbike-valle-y-parque-nacional-antuco-2026",
+    "registration_url": "https://ticketnexo.cl/evento/mountain-bike-antuco2026/",
+    "description": "Travesía Mountain Bike Valle y Parque Nacional Antuco 2026 La Municipalidad de Antuco, a través de la Dirección de Desarrollo Comunitario (DIDECO) y su...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -36.827,
+    "lng": -73.0503,
+    "geo": "region"
   },
   {
     "id": "cancelado-palguin-cerro-abajo-5-2026",
@@ -4802,38 +4928,6 @@
     "geo": "geocoded"
   },
   {
-    "id": "desafio-termas-del-flaco-2026",
-    "name": "Desafío Termas del Flaco",
-    "date": "2026-12-12",
-    "end_date": "2026-12-12",
-    "disciplines": [
-      "MTB"
-    ],
-    "region": "VI",
-    "region_name": "O'Higgins",
-    "commune": "Termas Del Flaco",
-    "location": "Termas Del Flaco, Región O'Higgins",
-    "distances": [
-      "78 km",
-      "39 km",
-      "16 km"
-    ],
-    "distance_min_km": 16.0,
-    "distance_max_km": 78.0,
-    "elevation_gain_m": 0,
-    "price_type": "paid",
-    "status": "open",
-    "organizer": "Organización oficial",
-    "url": "https://tusdesafios.com/events/desafio-termas-del-flaco-2026-6352",
-    "registration_url": "https://welcu.com/aventura-aconcagua/desafio-termas-del-flaco-2026",
-    "description": "Desafío Termas del Flaco 2026 El 12 de diciembre, llega una nueva edición del Desafío Termas del Flaco, una aventura de mountain bike en uno de los paisajes más imponentes de la cordillera. Esta ruta única combina montaña, roca y naturaleza en un recorrido que desafía y conquista a cada ciclista. Elige tu reto, vive la experiencia Con tres distancias disponibles, cada participante encontrará su propio desafío para pedalear y disfrutar al máximo: 78K - Desafío Completo: Para los que quieren re...",
-    "featured": false,
-    "source": "tusdesafios",
-    "lat": -34.95755,
-    "lng": -70.4368,
-    "geo": "geocoded"
-  },
-  {
     "id": "gran-fondo-lago-ranco-uci-2026",
     "name": "Gran Fondo Lago Ranco UCI World Series 2026",
     "date": "2026-12-12",
@@ -4990,6 +5084,37 @@
     "geo": "geocoded"
   },
   {
+    "id": "desafio-4-fechas-mtb-gran-final-2026",
+    "name": "Desafío 4 fechas MTB Gran Final",
+    "date": "2026-12-13",
+    "end_date": "2026-12-13",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "XI",
+    "region_name": "Aysén",
+    "commune": "Polideportivo 21 de abril",
+    "location": "Polideportivo 21 de abril, Región Aysén",
+    "distances": [
+      "40 km",
+      "28 km"
+    ],
+    "distance_min_km": 28.0,
+    "distance_max_km": 40.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/desafio-4-fechas-mtb-gran-final-2026",
+    "registration_url": "https://welcu.com/productora-de-eventos-patagonia-indomita-spa/desafio-cuarta-fecha-mtb",
+    "description": "Desafío 4 fechas MTB Gran Final es una carrera de mountain bike que se realiza el domingo 13 de diciembre de 2026 en el Polideportivo 21 de abril, Puerto...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -45.40835,
+    "lng": -72.68779,
+    "geo": "geocoded"
+  },
+  {
     "id": "desafio-bci-subaru-2026",
     "name": "Desafío Bci Subaru 2026",
     "date": "2026-12-13",
@@ -5030,16 +5155,17 @@
     "disciplines": [
       "MTB"
     ],
-    "region": null,
-    "region_name": null,
+    "region": "VII",
+    "region_name": "Maule",
     "commune": "Pencahue",
-    "location": "Pencahue",
+    "location": "Pencahue, Región Maule",
     "distances": [
-      "Ver bases"
+      "51 km",
+      "34 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
-    "elevation_gain_m": 0,
+    "distance_min_km": 34.0,
+    "distance_max_km": 51.0,
+    "elevation_gain_m": 550,
     "price_type": "paid",
     "status": "open",
     "organizer": "Club Thunderbike",
@@ -5048,38 +5174,9 @@
     "description": "DESAFÍO CERRO GRANDE CROSSCOUNTRY MARATÓN 2026 El Club de Ciclismo de Montaña Thunder Bike, fundado el 16 de junio de 1998 en la ciudad de Talca, tiene el agrado de invitar a toda la comunidad ciclista a participar en el Desafío Cerro Grande XCM 2026, que se llevará a cabo el domingo 13 de diciembre de 2026 en la comuna de Pencahue, provincia de Talca, Región del Maule. Acontinuación, se presentan las bases oficiales que regirán el desarrollo de esta competencia. 1.ANTECEDENTES GENERALES…",
     "featured": false,
     "source": "guca",
-    "location_unverified": true
-  },
-  {
-    "id": "desafio-el-carbon-2026",
-    "name": "Desafío El Carbón MTB 2026",
-    "date": "2026-12-13",
-    "end_date": "2026-12-13",
-    "disciplines": [
-      "MTB"
-    ],
-    "region": "VIII",
-    "region_name": "Biobío",
-    "commune": "Curanilahue",
-    "location": "Curanilahue - Cordillera de Nahuelbuta",
-    "distances": [
-      "30 km",
-      "55 km"
-    ],
-    "distance_min_km": 30,
-    "distance_max_km": 55,
-    "elevation_gain_m": 1300,
-    "price_type": "paid",
-    "status": "upcoming",
-    "organizer": "Club Ciclismo Nahuelbuta",
-    "url": "https://guca.cl",
-    "registration_url": "https://guca.cl",
-    "description": "Desafiante trazado por las históricas rutas mineras y bosques de la cordillera de Nahuelbuta.",
-    "featured": false,
-    "source": "guca",
-    "lat": -37.4789,
-    "lng": -73.3444,
-    "geo": "commune"
+    "lat": -35.39617,
+    "lng": -71.79937,
+    "geo": "geocoded"
   },
   {
     "id": "desafio-subaru-2026",
@@ -5143,6 +5240,37 @@
     "source": "bicineta",
     "lat": -37.25745,
     "lng": -73.24207,
+    "geo": "geocoded"
+  },
+  {
+    "id": "enduro-de-la-ctm-2026-2026-12-19",
+    "name": "Enduro de la CTM",
+    "date": "2026-12-19",
+    "end_date": "2026-12-19",
+    "disciplines": [
+      "MTB",
+      "Enduro"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Parque Guay Guay",
+    "location": "Parque Guay Guay, Región Metropolitana",
+    "distances": [
+      "18 km"
+    ],
+    "distance_min_km": 18.0,
+    "distance_max_km": 18.0,
+    "elevation_gain_m": 2200,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/enduro-de-la-ctm-2026",
+    "registration_url": "https://welcu.com/enduro-life/enduro-de-la-ctm-2026",
+    "description": "Prepárate para la experiencia única del Helibike CTM 2026 El sábado 14 de noviembre de 2026, la adrenalina y el espíritu de equipo se encuentran en la cima...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.25605,
+    "lng": -70.59551,
     "geo": "geocoded"
   },
   {
@@ -5212,7 +5340,8 @@
     "date": "2026-12-20",
     "end_date": "2026-12-20",
     "disciplines": [
-      "MTB"
+      "MTB",
+      "Gravel"
     ],
     "region": "XVI",
     "region_name": "Ñuble",
@@ -5279,11 +5408,12 @@
     "commune": "Retiro",
     "location": "Retiro, Región Maule",
     "distances": [
-      "Ver bases"
+      "57 km",
+      "27 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
-    "elevation_gain_m": 0,
+    "distance_min_km": 27.0,
+    "distance_max_km": 57.0,
+    "elevation_gain_m": 1100,
     "price_type": "paid",
     "status": "open",
     "organizer": "Organización oficial",
@@ -5385,33 +5515,63 @@
     "geo": "commune"
   },
   {
-    "id": "cronoescalada-farellones-2027",
-    "name": "Cronoescalada Lo Barnechea - Farellones 2027",
-    "date": "2027-01-09",
+    "id": "desafio-de-mar-a-cordillera-illapel-2027",
+    "name": "Desafío de Mar a Cordillera Illapel",
+    "date": "2027-01-08",
+    "end_date": "2027-01-10",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "IV",
+    "region_name": "Coquimbo",
+    "commune": "Salinas  Huentelauquén Norte",
+    "location": "Salinas  Huentelauquén Norte, Región Coquimbo",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/desafio-de-mar-a-cordillera-illapel-2027",
+    "registration_url": "https://eventos.portalanfibio.cl/grupo/3",
+    "description": "Desafío de Mar a Cordillera Illapel es una competencia de mountain bike que se realiza del viernes 8 al domingo 10 de enero de 2027 en Illapel, Región de...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -29.9533,
+    "lng": -71.3436,
+    "geo": "commune"
+  },
+  {
+    "id": "vuelta-ciclista-de-la-leche-2027",
+    "name": "Vuelta Ciclista de la Leche",
+    "date": "2027-01-08",
     "end_date": "2027-01-09",
     "disciplines": [
       "Ruta"
     ],
-    "region": "RM",
-    "region_name": "Metropolitana",
-    "commune": "Lo Barnechea",
-    "location": "Curva 1 a Curva 40, Farellones",
+    "region": "X",
+    "region_name": "Los Lagos",
+    "commune": "Puerto Octay",
+    "location": "Puerto Octay, Región Los Lagos",
     "distances": [
-      "32 km"
+      "Ver bases"
     ],
-    "distance_min_km": 32,
-    "distance_max_km": 32,
-    "elevation_gain_m": 1850,
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
     "price_type": "paid",
-    "status": "upcoming",
-    "organizer": "Club Ciclista Santiago",
-    "url": "https://ticketsport.cl",
-    "registration_url": "https://ticketsport.cl",
-    "description": "Prueba contrarreloj individual para escaladores enfrentando las míticas 40 curvas hacia el pueblo de Farellones.",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/22-vuelta-ciclista-de-la-leche-2026",
+    "registration_url": "https://docs.google.com/forms/d/1YUsNoE3S8ULHBIM91l-4CG8zrmYFUh8UDJRpdOuZE2c/viewform?edit_requested=true",
+    "description": "Vuelta Ciclista de la Leche es una carrera de ciclismo ruta que se realiza del viernes 8 al domingo 10 de enero de 2027 en Puerto Octay, Región de Los Lagos,...",
     "featured": false,
-    "source": "ticketsport",
-    "lat": -33.3542,
-    "lng": -70.5156,
+    "source": "tusdesafios",
+    "lat": -39.85,
+    "lng": -72.8333,
     "geo": "commune"
   },
   {
@@ -5474,36 +5634,6 @@
     "source": "bicineta",
     "lat": -34.9333,
     "lng": -72.1833,
-    "geo": "commune"
-  },
-  {
-    "id": "gran-fondo-valle-de-elqui-2027",
-    "name": "Gran Fondo Valle de Elqui",
-    "date": "2027-01-10",
-    "end_date": "2027-01-10",
-    "disciplines": [
-      "Ruta"
-    ],
-    "region": "IV",
-    "region_name": "Coquimbo",
-    "commune": "Coquimbo   Observatorio Mamalluca",
-    "location": "Coquimbo   Observatorio Mamalluca, Región Coquimbo",
-    "distances": [
-      "Ver bases"
-    ],
-    "distance_min_km": null,
-    "distance_max_km": null,
-    "elevation_gain_m": 0,
-    "price_type": "paid",
-    "status": "open",
-    "organizer": "Organización oficial",
-    "url": "https://tusdesafios.com/events/gran-fondo-valle-de-elqui-2026",
-    "registration_url": "http://www.granfondovalledeelqui.cl/",
-    "description": "Gran Fondo Valle de Elqui 2027: aventura en ruta única El 10 enero 2027 arranca una experiencia imperdible para amantes del ciclismo de ruta. Con salida a las 07:00 am, el recorrido atraviesa paisajes impresionantes de Coquimbo, La Serena, Vicuña, Chapilca, El Arenal y Mamalluca. Una carrera con todo lo que un ciclista sueña Este evento no es solo una competencia, sino una jornada completa para quienes disfrutan del running en ruta y el ciclismo de alto nivel. Quienes participen podrán experi...",
-    "featured": false,
-    "source": "tusdesafios",
-    "lat": -29.9533,
-    "lng": -71.3436,
     "geo": "commune"
   },
   {
@@ -5571,6 +5701,66 @@
     "geo": "commune"
   },
   {
+    "id": "brevet-fest-valdivia-brm400km-vuelta-entre-lagos-400k-2027",
+    "name": "Brevet Fest Valdivia - BRM400km - Vuelta Entre Lagos 400K",
+    "date": "2027-01-15",
+    "end_date": "2027-01-15",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "400 km"
+    ],
+    "distance_min_km": 400.0,
+    "distance_max_km": 400.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-fest-valdivia-brm400km-vuelta-entre-lagos-400k-2027",
+    "registration_url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm400km-vuelta-entre-lagos",
+    "description": "Brevet Fest Valdivia - BRM400km - Vuelta Entre Lagos 400K es una carrera de ciclismo ruta de 400 km que se realiza el viernes 15 de enero de 2027 a las 08:00...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-fest-valdivia-brm600km-vuelta-puerto-varas-600k-2027",
+    "name": "Brevet Fest Valdivia - BRM600km - Vuelta Puerto Varas 600K",
+    "date": "2027-01-15",
+    "end_date": "2027-01-15",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "600 km"
+    ],
+    "distance_min_km": 600.0,
+    "distance_max_km": 600.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-fest-valdivia-brm600km-vuelta-puerto-varas-600k-2027",
+    "registration_url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm600km-vuelta-puerto-varas",
+    "description": "Brevet Fest Valdivia - BRM600km - Vuelta Puerto Varas 600K es una carrera de ciclismo ruta que se realiza el viernes 15 de enero de 2027 a las 08:00 horas en...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
     "id": "leyendas-gravel-el-cruce-de-los-andes-2027",
     "name": "Leyendas Gravel El Cruce de los Andes",
     "date": "2027-01-15",
@@ -5589,7 +5779,7 @@
     "distance_max_km": 500.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
-    "status": "open",
+    "status": "cancelled",
     "organizer": "Organización oficial",
     "url": "https://tusdesafios.com/events/leyendas-gravel-el-cruce-de-los-andes-2027",
     "registration_url": "https://www.instagram.com/leyendasgravel/",
@@ -5601,8 +5791,98 @@
     "geo": "geocoded"
   },
   {
-    "id": "gran-fondo-valle-del-elqui-2027",
-    "name": "Gran Fondo Valle del Elqui 2027",
+    "id": "brevet-fest-valdivia-brm200km-los-puentes-de-valdivia-200k-2027",
+    "name": "Brevet Fest Valdivia - BRM200km - Los Puentes de Valdivia 200K",
+    "date": "2027-01-16",
+    "end_date": "2027-01-16",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-fest-valdivia-brm200km-los-puentes-de-valdivia-200k-2027",
+    "registration_url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm200km-los-puentes-de-valdivia",
+    "description": "Brevet Fest Valdivia - BRM200km - Los Puentes de Valdivia 200K es una carrera de ciclismo ruta que se realiza el sábado 16 de enero de 2027 a las 08:00 horas...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-fest-valdivia-brm300km-vuelta-al-lago-ranco-300k-2027",
+    "name": "Brevet Fest Valdivia - BRM300km - Vuelta al Lago Ranco 300K",
+    "date": "2027-01-16",
+    "end_date": "2027-01-16",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "300 km"
+    ],
+    "distance_min_km": 300.0,
+    "distance_max_km": 300.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-fest-valdivia-brm300km-vuelta-al-lago-ranco-300k-2027",
+    "registration_url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm300km-vuelta-al-lago-ranco",
+    "description": "Brevet Fest Valdivia - BRM300km - Vuelta al Lago Ranco 300K es una carrera de ciclismo ruta que se realiza el sábado 16 de enero de 2027 a las 08:00 horas en...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-fest-valdivia-pre-brevet-valdivia-130k-2027",
+    "name": "Brevet Fest Valdivia - Pre Brevet Valdivia 130K",
+    "date": "2027-01-16",
+    "end_date": "2027-01-16",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "130 km"
+    ],
+    "distance_min_km": 130.0,
+    "distance_max_km": 130.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-fest-valdivia-pre-brevet-valdivia-130k-2027",
+    "registration_url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-pre-brevet-valdivia",
+    "description": "Brevet Fest Valdivia - PRE BREVET VALDIVIA 130K es una carrera de ciclismo ruta que se realiza el sábado 16 de enero de 2027 a las 08:00 horas en Valdivia,...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
+    "id": "gran-fondo-valle-de-elqui-2027",
+    "name": "Gran Fondo Valle de Elqui",
     "date": "2027-01-17",
     "end_date": "2027-01-17",
     "disciplines": [
@@ -5610,24 +5890,56 @@
     ],
     "region": "IV",
     "region_name": "Coquimbo",
-    "commune": "Coquimbo",
-    "location": "Coquimbo, Región Coquimbo",
+    "commune": "Coquimbo   Observatorio Mamalluca",
+    "location": "Coquimbo   Observatorio Mamalluca, Región Coquimbo",
     "distances": [
-      "Ver bases"
+      "134 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
+    "distance_min_km": 134.0,
+    "distance_max_km": 134.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
     "status": "open",
-    "organizer": "Bicineta / Organización Local",
-    "url": "https://www.granfondovalledeelqui.cl/",
-    "registration_url": "https://www.granfondovalledeelqui.cl/",
-    "description": "GFVDE ya tiene nueva fecha 📅 17 de Enero 2027 🙌🏻 📍IV región, Coquimbo",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/gran-fondo-valle-de-elqui-2026",
+    "registration_url": "http://www.granfondovalledeelqui.cl/",
+    "description": "Gran Fondo Valle de Elqui 2027: aventura en ruta única El 10 enero 2027 arranca una experiencia imperdible para amantes del ciclismo de ruta. Con salida a las 07:00 am, el recorrido atraviesa paisajes impresionantes de Coquimbo, La Serena, Vicuña, Chapilca, El Arenal y Mamalluca. Una carrera con todo lo que un ciclista sueña Este evento no es solo una competencia, sino una jornada completa para quienes disfrutan del running en ruta y el ciclismo de alto nivel. Quienes participen podrán experi...",
     "featured": false,
-    "source": "bicineta",
+    "source": "tusdesafios",
     "lat": -29.9533,
     "lng": -71.3436,
+    "geo": "commune"
+  },
+  {
+    "id": "rally-costero-purranque-rcp-by-sunckel-2027",
+    "name": "Rally Costero Purranque RCP by Sunckel",
+    "date": "2027-01-17",
+    "end_date": "2027-01-17",
+    "disciplines": [
+      "MTB",
+      "Gravel"
+    ],
+    "region": "X",
+    "region_name": "Los Lagos",
+    "commune": "Cancha Hueyusca",
+    "location": "Cancha Hueyusca, Región Los Lagos",
+    "distances": [
+      "84 km",
+      "51 km"
+    ],
+    "distance_min_km": 51.0,
+    "distance_max_km": 84.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/rcp2027-by-sunckel-2027",
+    "registration_url": "https://match-sport.com/evento.php?id=4",
+    "description": "Rally Costero Purranque RCP 2027 by Sunckel El domingo 17 de enero de 2027, desde las 08:00 hrs, Purranque se convierte en el epicentro del mountain bike con...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.85,
+    "lng": -72.8333,
     "geo": "commune"
   },
   {
@@ -5691,6 +6003,36 @@
     "geo": "geocoded"
   },
   {
+    "id": "cvo-kids-2027",
+    "name": "CVO Kids",
+    "date": "2027-01-23",
+    "end_date": "2027-01-23",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "X",
+    "region_name": "Los Lagos",
+    "commune": "Las Cascadas",
+    "location": "Las Cascadas, Región Los Lagos",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/cvo-kids-2027",
+    "registration_url": "https://welcu.com/conquista-chile/_cvokids_2027",
+    "description": "¡Llega CVO® Kids 2027, el desafío MTB para los más jóvenes! Este sábado 23 de enero de 2027, en el pintoresco Campo Base CVO® en Las Cascadas, Puerto Octay,...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.85,
+    "lng": -72.8333,
+    "geo": "commune"
+  },
+  {
     "id": "conquista-volcan-osorno-2027",
     "name": "Conquista Volcán Osorno 2027",
     "date": "2027-01-23",
@@ -5734,10 +6076,12 @@
     "commune": "Futaleufú",
     "location": "Futaleufú, Región Los Lagos",
     "distances": [
-      "Ver bases"
+      "86 km",
+      "32 km",
+      "15 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
+    "distance_min_km": 15.0,
+    "distance_max_km": 86.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
     "status": "open",
@@ -5783,38 +6127,6 @@
     "geo": "commune"
   },
   {
-    "id": "desafio-huilo-huilo-2027",
-    "name": "Desafío Huilo Huilo MTB 2027",
-    "date": "2027-01-30",
-    "end_date": "2027-01-31",
-    "disciplines": [
-      "MTB",
-      "Gravel"
-    ],
-    "region": "XIV",
-    "region_name": "Los Ríos",
-    "commune": "Neltume",
-    "location": "Reserva Huilo Huilo, Neltume",
-    "distances": [
-      "35 km",
-      "60 km"
-    ],
-    "distance_min_km": 35,
-    "distance_max_km": 60,
-    "elevation_gain_m": 1500,
-    "price_type": "paid",
-    "status": "upcoming",
-    "organizer": "Club Huilo Huilo Aventura",
-    "url": "https://ticketsport.cl",
-    "registration_url": "https://ticketsport.cl",
-    "description": "Competencia de MTB y Gravel dentro del corazón de la selva valdiviana con pasadas por ríos, cascadas y puentes colgantes.",
-    "featured": false,
-    "source": "ticketsport",
-    "lat": -39.8519,
-    "lng": -71.9486,
-    "geo": "commune"
-  },
-  {
     "id": "gravel-forest-race-river-2027",
     "name": "Gravel Forest Race RIVER",
     "date": "2027-01-30",
@@ -5845,6 +6157,37 @@
     "geo": "geocoded"
   },
   {
+    "id": "lake-to-river-2027",
+    "name": "Lake to River",
+    "date": "2027-01-30",
+    "end_date": "2027-01-30",
+    "disciplines": [
+      "MTB",
+      "Gravel"
+    ],
+    "region": "VIII",
+    "region_name": "Biobío",
+    "commune": "San Pedro de la Paz",
+    "location": "San Pedro de la Paz, Región Biobío",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/lake-to-river-2027",
+    "registration_url": "https://www.olimbikesport.com/detalles-y-registro/lake-to-river-ii-2027",
+    "description": "Lake to River es una carrera de mountain bike y gravel que se realiza el sábado 30 de enero de 2027 desde las 06:00 horas en San Pedro de la Paz, Región del...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -36.84,
+    "lng": -73.1,
+    "geo": "commune"
+  },
+  {
     "id": "azuda-mtb-pichidegua-2027",
     "name": "Azuda MTB Pichidegua 2027",
     "date": "2027-01-31",
@@ -5863,7 +6206,7 @@
     ],
     "distance_min_km": 15.0,
     "distance_max_km": 35.0,
-    "elevation_gain_m": 0,
+    "elevation_gain_m": 980,
     "price_type": "paid",
     "status": "open",
     "organizer": "Bicineta / Organización Local",
@@ -5890,10 +6233,11 @@
     "commune": "Contulmo",
     "location": "Contulmo, Región Biobío",
     "distances": [
-      "Ver bases"
+      "40 km",
+      "20 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
+    "distance_min_km": 20.0,
+    "distance_max_km": 40.0,
     "elevation_gain_m": 1500,
     "price_type": "paid",
     "status": "open",
@@ -5908,13 +6252,45 @@
     "geo": "commune"
   },
   {
+    "id": "tour-desafio-concepcion-con-martin-vidaurre-2027",
+    "name": "Tour Desafío Concepción con Martín Vidaurre",
+    "date": "2027-01-31",
+    "end_date": "2027-01-31",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "VIII",
+    "region_name": "Biobío",
+    "commune": "Concepción",
+    "location": "Concepción, Región Biobío",
+    "distances": [
+      "104 km",
+      "13 km"
+    ],
+    "distance_min_km": 13.0,
+    "distance_max_km": 104.0,
+    "elevation_gain_m": 950,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/tour-desafio-concepcion-2027",
+    "registration_url": "https://www.eventrid.cl/eventos/sherpaproducciones/tour-desafio-concepcion",
+    "description": "Tour Desafío Concepción es una carrera de ciclismo ruta que se realiza el domingo 31 de enero de 2027 a las 08:00 horas en Concepción, Chile, con distancias...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -36.827,
+    "lng": -73.0503,
+    "geo": "commune"
+  },
+  {
     "id": "desafio-reloncavi-2027",
     "name": "Desafío Reloncaví 2027",
     "date": "2027-02-03",
     "end_date": "2027-02-07",
     "disciplines": [
       "Cicloturismo",
-      "Ultra/Bikepacking"
+      "Ultra/Bikepacking",
+      "Gravel"
     ],
     "region": "X",
     "region_name": "Los Lagos",
@@ -5966,6 +6342,37 @@
     "source": "ciclismochile",
     "lat": -39.8142,
     "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
+    "id": "vertical-experience-downhill-pucon-2027",
+    "name": "Vertical Experience Downhill Pucón",
+    "date": "2027-02-06",
+    "end_date": "2027-02-07",
+    "disciplines": [
+      "MTB",
+      "Enduro"
+    ],
+    "region": "IX",
+    "region_name": "La Araucanía",
+    "commune": "El Valle Bike Park Pucón",
+    "location": "El Valle Bike Park Pucón, Región La Araucanía",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/vertical-experience-downhill-pucon-2027",
+    "registration_url": "https://cronometrajeinstantaneo.com/inscripciones/vertical-experience-dowhill-pucon-2027",
+    "description": "Vertical Experience Downhill Pucón es una competencia de enduro/DH que se realiza el sábado 6 y domingo 7 de febrero de 2027 en El Valle Bike Park Pucón,...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.2822,
+    "lng": -71.9744,
     "geo": "commune"
   },
   {
@@ -6096,17 +6503,18 @@
     "date": "2027-02-20",
     "end_date": "2027-02-20",
     "disciplines": [
-      "MTB"
+      "MTB",
+      "Gravel"
     ],
     "region": "XIV",
     "region_name": "Los Ríos",
     "commune": "Corral",
     "location": "Corral, Región Los Ríos",
     "distances": [
-      "Ver bases"
+      "120 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
+    "distance_min_km": 120.0,
+    "distance_max_km": 120.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
     "status": "open",
@@ -6279,7 +6687,8 @@
     "date": "2027-03-06",
     "end_date": "2027-03-06",
     "disciplines": [
-      "MTB"
+      "MTB",
+      "Gravel"
     ],
     "region": "VII",
     "region_name": "Maule",
@@ -6303,6 +6712,36 @@
     "lat": -34.9333,
     "lng": -72.1833,
     "geo": "commune"
+  },
+  {
+    "id": "mountain-bike-tour-fecha-1-2027",
+    "name": "Mountain Bike Tour (Fecha 1)",
+    "date": "2027-03-07",
+    "end_date": "2027-03-07",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "R. Metropolitana",
+    "location": "R. Metropolitana, Región Metropolitana",
+    "distances": [
+      "60 km"
+    ],
+    "distance_min_km": 60.0,
+    "distance_max_km": 60.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/mountain-bike-tour-fecha-1-2027",
+    "registration_url": "https://welcu.com/demaria/mountainbiketour1",
+    "description": "Mountainbike Tour 2027: ¡Seis fechas imperdibles para los amantes del MTB! El Mountainbike Tour es el circuito de competencias de mountainbike más completo...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.389,
+    "lng": -70.80177,
+    "geo": "geocoded"
   },
   {
     "id": "campeonato-panamericano-de-mtb-xco-2027",
@@ -6407,10 +6846,10 @@
     "commune": "Mall Sport",
     "location": "Mall Sport, Región Metropolitana",
     "distances": [
-      "Ver bases"
+      "45 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
+    "distance_min_km": 45.0,
+    "distance_max_km": 45.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
     "status": "open",
@@ -6674,38 +7113,6 @@
     "geo": "geocoded"
   },
   {
-    "id": "gran-rally-mtb-otono-ranquino-2027",
-    "name": "Gran Rally MTB: Otoño Ranquino 2027",
-    "date": "2027-04-10",
-    "end_date": "2027-04-10",
-    "disciplines": [
-      "MTB",
-      "Gravel"
-    ],
-    "region": "XIV",
-    "region_name": "Los Ríos",
-    "commune": "Lago Ranco",
-    "location": "Costanera Lago Ranco",
-    "distances": [
-      "35 km",
-      "65 km"
-    ],
-    "distance_min_km": 35,
-    "distance_max_km": 65,
-    "elevation_gain_m": 1200,
-    "price_type": "paid",
-    "status": "upcoming",
-    "organizer": "TicketSport / Ranco Riders",
-    "url": "https://ticketsport.cl",
-    "registration_url": "https://ticketsport.cl",
-    "description": "Tradicional XCM otoñal entre bosques nativos y cerros con vista panorámica a la cuenca del Ranco.",
-    "featured": false,
-    "source": "ticketsport",
-    "lat": -40.3167,
-    "lng": -72.4833,
-    "geo": "commune"
-  },
-  {
     "id": "gravel-forest-race-wild-2027",
     "name": "Gravel Forest Race WILD",
     "date": "2027-04-10",
@@ -6748,10 +7155,10 @@
     "commune": "Curacavi",
     "location": "Curacavi, Región Metropolitana",
     "distances": [
-      "Ver bases"
+      "130 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
+    "distance_min_km": 130.0,
+    "distance_max_km": 130.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
     "status": "open",
@@ -6950,6 +7357,100 @@
     "source": "ridechile",
     "lat": -34.64032,
     "lng": -71.36613,
+    "geo": "geocoded"
+  },
+  {
+    "id": "l-etape-valdivia-by-tour-de-france-2027",
+    "name": "L'Étape Valdivia by Tour de France",
+    "date": "2027-10-31",
+    "end_date": "2027-10-31",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "110 km",
+      "60 km",
+      "30 km"
+    ],
+    "distance_min_km": 30.0,
+    "distance_max_km": 110.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/l-etape-valdivia-by-tour-de-france-2027",
+    "registration_url": "https://valdivia.letapeseries.com/registration",
+    "description": "L'Étape Valdivia by Tour de France 2027 El 31 de octubre de 2027, vuelve a la Región de Los Ríos un evento que todo amante del ciclismo espera con ansias....",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
+    "id": "across-andes-volcano-edition-2027",
+    "name": "Across Andes Volcano Edition",
+    "date": "2027-11-21",
+    "end_date": "2027-11-26",
+    "disciplines": [
+      "Gravel"
+    ],
+    "region": "IX",
+    "region_name": "La Araucanía",
+    "commune": "Plaza de Pucón",
+    "location": "Plaza de Pucón, Región La Araucanía",
+    "distances": [
+      "800 km"
+    ],
+    "distance_min_km": 800.0,
+    "distance_max_km": 800.0,
+    "elevation_gain_m": 12000,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/across-andes-volcano-edition-2027",
+    "registration_url": "https://register.acrossandes.cc",
+    "description": "Across Andes 2027: 800 km de gravel entre volcanes Del 21 al 26 de noviembre de 2027 vuelve Across Andes Volcano Edition, una prueba de bikepacking...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.2822,
+    "lng": -71.9744,
+    "geo": "commune"
+  },
+  {
+    "id": "desafio-termas-del-flaco-2027",
+    "name": "Desafío Termas del Flaco",
+    "date": "2027-12-11",
+    "end_date": "2027-12-11",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "VI",
+    "region_name": "O'Higgins",
+    "commune": "Termas del Flaco",
+    "location": "Termas del Flaco, Región O'Higgins",
+    "distances": [
+      "78 km",
+      "39 km",
+      "16 km"
+    ],
+    "distance_min_km": 16.0,
+    "distance_max_km": 78.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/desafio-termas-del-flaco-2026-6352",
+    "registration_url": "https://welcu.com/aventura-aconcagua/desafio-termas-del-flaco-2026",
+    "description": "Desafío Termas del Flaco 2027 El 11 de diciembre, llega una nueva edición del Desafío Termas del Flaco, una aventura de mountain bike en uno de los paisajes...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -34.95755,
+    "lng": -70.4368,
     "geo": "geocoded"
   }
 ]
