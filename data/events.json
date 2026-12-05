@@ -4363,6 +4363,36 @@
     "geo": "commune"
   },
   {
+    "id": "vuelta-ciclista-del-biobio-2026",
+    "name": "Vuelta Ciclista del Biobío",
+    "date": "2026-12-02",
+    "end_date": "2026-12-06",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "VIII",
+    "region_name": "Biobío",
+    "commune": "Concepción",
+    "location": "Concepción, Región Biobío",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Bicineta / Organización Local",
+    "url": "https://www.vueltadelbiobio.cl/",
+    "registration_url": "https://www.vueltadelbiobio.cl/",
+    "description": "Del 1 al 6 de diciembre llega la Vuelta Ciclista del Biobío 2026. Seis días de competencia, deporte y emoción recorrerán nuestra región. ¡Prepárate para vivir la pasión del ciclismo!",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -36.827,
+    "lng": -73.0503,
+    "geo": "commune"
+  },
+  {
     "id": "travesia-conguillio-2026",
     "name": "Travesía Conguillío",
     "date": "2026-12-04",
@@ -4707,6 +4737,36 @@
     "source": "tusdesafios",
     "lat": -29.9533,
     "lng": -71.3436,
+    "geo": "commune"
+  },
+  {
+    "id": "el-ancho-de-chile-2026",
+    "name": "El Ancho de Chile",
+    "date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Bicineta / Organización Local",
+    "url": "https://www.instagram.com/p/DgiQzqdu2MZ/",
+    "registration_url": "https://www.instagram.com/p/DgiQzqdu2MZ/",
+    "description": "Hacia Valparaíso iremos a velocidad tranquila, para que todos y todas puedan sumarse y disfrutar el camino. Hacia Portillo subiremos a una velocidad más rápida.",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -33.4489,
+    "lng": -70.6693,
     "geo": "commune"
   },
   {
@@ -5548,7 +5608,7 @@
     "id": "vuelta-ciclista-de-la-leche-2027",
     "name": "Vuelta Ciclista de la Leche",
     "date": "2027-01-08",
-    "end_date": "2027-01-09",
+    "end_date": "2027-01-10",
     "disciplines": [
       "Ruta"
     ],
@@ -6746,7 +6806,7 @@
   {
     "id": "campeonato-panamericano-de-mtb-xco-2027",
     "name": "Campeonato Panamericano de MTB XCO",
-    "date": "2027-03-08",
+    "date": "2027-03-11",
     "end_date": "2027-03-14",
     "disciplines": [
       "MTB"
@@ -6769,36 +6829,6 @@
     "description": "Campeonato Panamericano de MTB XCO: MTB. Fuente: calendario de Ridechile.cl.",
     "featured": false,
     "source": "ridechile",
-    "lat": -39.8142,
-    "lng": -73.2459,
-    "geo": "commune"
-  },
-  {
-    "id": "campeonato-panamericano-mtb-2027",
-    "name": "Campeonato Panamericano MTB",
-    "date": "2027-03-11",
-    "end_date": "2027-03-14",
-    "disciplines": [
-      "MTB"
-    ],
-    "region": "XIV",
-    "region_name": "Los Ríos",
-    "commune": "Valdivia",
-    "location": "Valdivia, Región Los Ríos",
-    "distances": [
-      "Ver bases"
-    ],
-    "distance_min_km": null,
-    "distance_max_km": null,
-    "elevation_gain_m": 0,
-    "price_type": "paid",
-    "status": "open",
-    "organizer": "Bicineta / Organización Local",
-    "url": "https://www.instagram.com/p/DcZDVx9KtqY/",
-    "registration_url": "https://www.instagram.com/p/DcZDVx9KtqY/",
-    "description": "CAMPEONATO PANAMERICANO ELITE/SUB23/JUNIOR MTB XCO/XCC/XCR/XCE 2027 🇨🇱 💥El próximo 2027 llega el esperado Campeonato Panamericano MTB XC PRE OLÍMPICO al circuito de Valdivia, Chile.",
-    "featured": false,
-    "source": "bicineta",
     "lat": -39.8142,
     "lng": -73.2459,
     "geo": "commune"
