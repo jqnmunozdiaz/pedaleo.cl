@@ -5517,6 +5517,37 @@
     "geo": "commune"
   },
   {
+    "id": "reagendado-palguin-cerro-abajo-5-2026",
+    "name": "[REAGENDADO] Palguín Cerro Abajo #5",
+    "date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "disciplines": [
+      "MTB",
+      "Enduro"
+    ],
+    "region": "IX",
+    "region_name": "La Araucanía",
+    "commune": "Palguín Alto",
+    "location": "Palguín Alto, Región La Araucanía",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Bicineta / Organización Local",
+    "url": "https://www.instagram.com/fast_line2026/",
+    "registration_url": "https://www.instagram.com/fast_line2026/",
+    "description": "Este 26 y 27 de diciembre, todos invitados a vivir la adrenalina de PCA FAST LINE.",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -39.42951,
+    "lng": -71.7592,
+    "geo": "geocoded"
+  },
+  {
     "id": "11-desafio-mtb-pemuco-2026",
     "name": "11° DESAFÍO MTB PEMUCO 2026",
     "date": "2026-12-27",
@@ -7173,6 +7204,34 @@
     "geo": "geocoded"
   },
   {
+    "id": "desafio-cerro-grande-2027",
+    "name": "Desafío Cerro Grande 2027",
+    "date": "2027-04-11",
+    "end_date": "2027-04-11",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": null,
+    "region_name": null,
+    "commune": "Pencahue",
+    "location": "Pencahue",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Club Thunderbike",
+    "url": "https://guca.cl/att_tickets/public/e/838/desafio-cerro-grande-2026",
+    "registration_url": "https://guca.cl/att_tickets/public/e/838/desafio-cerro-grande-2026",
+    "description": "DESAFÍO CERRO GRANDE CROSSCOUNTRY MARATÓN 2027 El Club de Ciclismo de Montaña Thunder Bike, fundado el 16 de junio de 1998 en la ciudad de Talca, tiene el agrado de invitar a toda la comunidad ciclista a participar en el Desafío Cerro Grande XCM 2026, que se llevará a cabo el domingo 13 de diciembre de 2026 en la comuna de Pencahue, provincia de Talca, Región del Maule. Acontinuación, se presentan las bases oficiales que regirán el desarrollo de esta competencia. ANTECEDENTES GENERALES •Nombre…",
+    "featured": false,
+    "source": "guca",
+    "location_unverified": true
+  },
+  {
     "id": "gran-fondo-curacavi-2027",
     "name": "Gran Fondo Curacaví 2027",
     "date": "2027-04-18",
@@ -7419,6 +7478,68 @@
     "source": "tusdesafios",
     "lat": -39.8142,
     "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
+    "id": "bikingman-chile-antakari-2027",
+    "name": "Bikingman Chile Antakari 2027",
+    "date": "2027-11-02",
+    "end_date": "2027-11-06",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Gravel"
+    ],
+    "region": "IV",
+    "region_name": "Coquimbo",
+    "commune": "Valle del Elqui",
+    "location": "Valle del Elqui, Región Coquimbo",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Biking Man",
+    "url": "https://bikingman.com/en/555chile-2027-en/",
+    "registration_url": "https://bikingman.com/en/555chile-2027-en/",
+    "description": "Explore the Elqui Valley along magnificent gravel trails, discover the history of Vicuña and its ancient culture, and gaze upon the clearest skies on the planet. The Ruta Antakari awaits you.",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -29.9533,
+    "lng": -71.3436,
+    "geo": "commune"
+  },
+  {
+    "id": "bikingman-chile-la-ruta-antakari-2027",
+    "name": "BikingMan Chile La Ruta Antakari",
+    "date": "2027-11-04",
+    "end_date": "2027-11-06",
+    "disciplines": [
+      "Gravel"
+    ],
+    "region": "IV",
+    "region_name": "Coquimbo",
+    "commune": "Valle del Elqui",
+    "location": "Valle del Elqui, Región Coquimbo",
+    "distances": [
+      "555 km",
+      "250 km"
+    ],
+    "distance_min_km": 250.0,
+    "distance_max_km": 555.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/bikingman-chile-la-ruta-antakari-2027",
+    "registration_url": "https://bikingman.com/en/555chile-2027-en/",
+    "description": "BikingMan Chile La Ruta Antakari es una carrera de gravel que se realiza del jueves 4 de noviembre de 2027 a las 08:00 h hasta el sábado 6 de noviembre de...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -29.9533,
+    "lng": -71.3436,
     "geo": "commune"
   },
   {
