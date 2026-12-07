@@ -6218,36 +6218,6 @@
     "geo": "commune"
   },
   {
-    "id": "gravel-forest-race-river-2027",
-    "name": "Gravel Forest Race RIVER",
-    "date": "2027-01-30",
-    "end_date": "2027-01-31",
-    "disciplines": [
-      "Gravel"
-    ],
-    "region": "VIII",
-    "region_name": "Biobío",
-    "commune": "Junquillar",
-    "location": "Junquillar, Región Biobío",
-    "distances": [
-      "Ver bases"
-    ],
-    "distance_min_km": null,
-    "distance_max_km": null,
-    "elevation_gain_m": 0,
-    "price_type": "paid",
-    "status": "open",
-    "organizer": "Forest Gravel Race Series",
-    "url": "https://www.forestgravelraceseries.com/event-details/serie-02-river",
-    "registration_url": "https://www.forestgravelraceseries.com/event-details/serie-02-river",
-    "description": "Versión RIVER. Pronto más info",
-    "featured": false,
-    "source": "bicineta",
-    "lat": -36.90504,
-    "lng": -73.12717,
-    "geo": "geocoded"
-  },
-  {
     "id": "lake-to-river-2027",
     "name": "Lake to River",
     "date": "2027-01-30",
@@ -7171,36 +7141,6 @@
     "source": "bicineta",
     "lat": -35.43212,
     "lng": -71.63064,
-    "geo": "geocoded"
-  },
-  {
-    "id": "gravel-forest-race-wild-2027",
-    "name": "Gravel Forest Race WILD",
-    "date": "2027-04-10",
-    "end_date": "2027-04-11",
-    "disciplines": [
-      "Gravel"
-    ],
-    "region": "VIII",
-    "region_name": "Biobío",
-    "commune": "Saltos del Laja",
-    "location": "Saltos del Laja, Región Biobío",
-    "distances": [
-      "Ver bases"
-    ],
-    "distance_min_km": null,
-    "distance_max_km": null,
-    "elevation_gain_m": 0,
-    "price_type": "paid",
-    "status": "open",
-    "organizer": "Forest Gravel Race Series",
-    "url": "https://www.forestgravelraceseries.com/event-details/serie-03-wild",
-    "registration_url": "https://www.forestgravelraceseries.com/event-details/serie-03-wild",
-    "description": "Versión WILD. Pronto más info",
-    "featured": false,
-    "source": "bicineta",
-    "lat": -37.48335,
-    "lng": -72.36963,
     "geo": "geocoded"
   },
   {
