@@ -4926,37 +4926,6 @@
     "geo": "commune"
   },
   {
-    "id": "copa-chile-downhill-sur-3-2026",
-    "name": "Copa Chile Downhill Sur #3",
-    "date": "2026-12-12",
-    "end_date": "2026-12-13",
-    "disciplines": [
-      "Enduro",
-      "MTB"
-    ],
-    "region": "XI",
-    "region_name": "Aysén",
-    "commune": "Coyhaique",
-    "location": "Coyhaique, Región Aysén",
-    "distances": [
-      "Ver bases"
-    ],
-    "distance_min_km": null,
-    "distance_max_km": null,
-    "elevation_gain_m": 0,
-    "price_type": "paid",
-    "status": "open",
-    "organizer": "Bicineta / Organización Local",
-    "url": "https://www.instagram.com/rcchdownhill/",
-    "registration_url": "https://www.instagram.com/rcchdownhill/",
-    "description": "🔴 SANTA BÁRBARA 17-18 de Octubre 🔴 SANTA BÁRBARA 05-06 Diciembre 🔴 VIÑA 12-13 de Diciembre",
-    "featured": false,
-    "source": "bicineta",
-    "lat": -45.5752,
-    "lng": -72.0662,
-    "geo": "commune"
-  },
-  {
     "id": "cronoescalada-trail-vs-mtb-2026",
     "name": "Cronoescalada Trail vs MTB",
     "date": "2026-12-12",
@@ -7051,6 +7020,38 @@
     "geo": "commune"
   },
   {
+    "id": "mtb-xcm-la-fragua-fecha-1-2027",
+    "name": "MTB XCM La Fragua (Fecha 1)",
+    "date": "2027-04-03",
+    "end_date": "2027-04-03",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Curacaví",
+    "location": "Curacaví, Región Metropolitana",
+    "distances": [
+      "30 km",
+      "20 km",
+      "10 km"
+    ],
+    "distance_min_km": 10.0,
+    "distance_max_km": 30.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/mtb-xcm-la-fragua-fecha-1-2027",
+    "registration_url": "https://welcu.com/umbral-producciones/mtb-la-fragua-2027",
+    "description": "MTB XCM La Fragua (Fecha 1) es una carrera de mountain bike que se realiza el sábado 3 de abril de 2027 desde las 09:00 horas en el Fundo La Fragua,...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4078,
+    "lng": -71.1378,
+    "geo": "commune"
+  },
+  {
     "id": "del-fuego-gravel-race-2027",
     "name": "Del Fuego Gravel Race 2027",
     "date": "2027-04-10",
@@ -7126,10 +7127,11 @@
     "commune": "Mall Plaza Maule",
     "location": "Mall Plaza Maule - VII. Maule",
     "distances": [
-      "Ver bases"
+      "140 km",
+      "48 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
+    "distance_min_km": 48.0,
+    "distance_max_km": 140.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
     "status": "open",
@@ -7389,6 +7391,129 @@
     "geo": "geocoded"
   },
   {
+    "id": "gfny-chile-2027",
+    "name": "GFNY Chile",
+    "date": "2027-09-26",
+    "end_date": "2027-09-26",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "V",
+    "region_name": "Valparaíso",
+    "commune": "Viña Veramonte",
+    "location": "Viña Veramonte, Región Valparaíso",
+    "distances": [
+      "128 km",
+      "76 km"
+    ],
+    "distance_min_km": 76.0,
+    "distance_max_km": 128.0,
+    "elevation_gain_m": 1800,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/gfny-chile-2027",
+    "registration_url": "https://chile.gfny.com",
+    "description": "GFNY Chile 2027: sé pro por un día en el valle de Casablanca El GFNY Chile es la fecha chilena del circuito mundial Gran Fondo New York, y uno de los gran...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.0472,
+    "lng": -71.6127,
+    "geo": "commune"
+  },
+  {
+    "id": "uci-gran-fondo-chile-2027",
+    "name": "UCI Gran Fondo Chile",
+    "date": "2027-10-03",
+    "end_date": "2027-10-03",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Lago Ranco",
+    "location": "Lago Ranco, Región Los Ríos",
+    "distances": [
+      "114 km",
+      "80 km"
+    ],
+    "distance_min_km": 80.0,
+    "distance_max_km": 114.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/uci-gran-fondo-chile-2027",
+    "registration_url": "https://www.ucigranfondochile.com/",
+    "description": "UCI Gran Fondo Chile 2027: clasifica al Mundial desde Lago Ranco El UCI Gran Fondo Chile es la fecha chilena del UCI Gran Fondo World Series, el circuito...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -40.3167,
+    "lng": -72.4833,
+    "geo": "commune"
+  },
+  {
+    "id": "gran-fondo-nevados-de-chillan-2027",
+    "name": "Gran Fondo Nevados de Chillán",
+    "date": "2027-10-09",
+    "end_date": "2027-10-09",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XVI",
+    "region_name": "Ñuble",
+    "commune": "Plaza de Armas de Chillán",
+    "location": "Plaza de Armas de Chillán, Región Ñuble",
+    "distances": [
+      "114 km",
+      "55 km"
+    ],
+    "distance_min_km": 55.0,
+    "distance_max_km": 114.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/gran-fondo-nevados-de-chillan-2027",
+    "registration_url": "https://www.granfondonevados.cl",
+    "description": "Gran Fondo Nevados de Chillán 2027: de la ciudad a la nieve en un solo día ¿Te imaginas cruzar la meta entre la nieve, como en una etapa de montaña del Giro?...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -36.6066,
+    "lng": -72.1034,
+    "geo": "commune"
+  },
+  {
+    "id": "gran-fondo-matanzas-2027",
+    "name": "Gran Fondo Matanzas",
+    "date": "2027-10-16",
+    "end_date": "2027-10-16",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "VI",
+    "region_name": "O'Higgins",
+    "commune": "Matanzas",
+    "location": "Matanzas, Región O'Higgins",
+    "distances": [
+      "120 km"
+    ],
+    "distance_min_km": 120.0,
+    "distance_max_km": 120.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/gran-fondo-matanzas-2027",
+    "registration_url": "https://www.instagram.com/granfondomatanzas/",
+    "description": "Gran Fondo Matanzas 2027: ciclismo de ruta entre mar, viñas y molinos El Gran Fondo Matanzas se ha ganado un lugar en el calendario de ciclismo de ruta de la...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.9592,
+    "lng": -71.8711,
+    "geo": "commune"
+  },
+  {
     "id": "l-etape-valdivia-by-tour-de-france-2027",
     "name": "L'Étape Valdivia by Tour de France",
     "date": "2027-10-31",
@@ -7510,6 +7635,38 @@
     "source": "tusdesafios",
     "lat": -39.2822,
     "lng": -71.9744,
+    "geo": "commune"
+  },
+  {
+    "id": "giro-del-lago-2027",
+    "name": "Giro del Lago",
+    "date": "2027-11-21",
+    "end_date": "2027-11-21",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "X",
+    "region_name": "Los Lagos",
+    "commune": "Playa Venado",
+    "location": "Playa Venado, Región Los Lagos",
+    "distances": [
+      "163 km",
+      "80 km",
+      "40 km"
+    ],
+    "distance_min_km": 40.0,
+    "distance_max_km": 163.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/giro-del-lago-2027",
+    "registration_url": "https://www.girodellago.cl/#inscripciones",
+    "description": "Giro del Lago 2027: la vuelta al Llanquihue cumple 10 ediciones El Giro del Lago es uno de los gran fondos más emblemáticos de Chile, y en 2027 celebra su...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.85,
+    "lng": -72.8333,
     "geo": "commune"
   },
   {
