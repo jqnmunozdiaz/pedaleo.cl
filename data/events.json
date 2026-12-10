@@ -5697,6 +5697,39 @@
     "geo": "commune"
   },
   {
+    "id": "desafio-bci-subaru-2026-2027",
+    "name": "Desafío Bci Subaru 2026",
+    "date": "2027-01-10",
+    "end_date": "2027-01-10",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Las Condes",
+    "location": "Las Condes, Región Metropolitana",
+    "distances": [
+      "45 km",
+      "33 km",
+      "25 km",
+      "16 km"
+    ],
+    "distance_min_km": 16.0,
+    "distance_max_km": 45.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://welcu.com/demaria/desafiosubaru",
+    "registration_url": "https://welcu.com/demaria/desafiosubaru",
+    "description": "Desafío Bci Subaru 2026. Ciclismo.",
+    "featured": false,
+    "source": "ciclismochile",
+    "lat": -33.4117,
+    "lng": -70.58,
+    "geo": "commune"
+  },
+  {
     "id": "huilo-huilo-outdoor-experience-2027",
     "name": "Huilo Huilo Outdoor Experience 2027",
     "date": "2027-01-14",
@@ -5941,6 +5974,38 @@
     "geo": "commune"
   },
   {
+    "id": "cronoescalada-trail-vs-mtb-2027",
+    "name": "Cronoescalada Trail vs MTB",
+    "date": "2027-01-17",
+    "end_date": "2027-01-17",
+    "disciplines": [
+      "MTB",
+      "Gravel",
+      "Ruta"
+    ],
+    "region": "IX",
+    "region_name": "La Araucanía",
+    "commune": "Caburga",
+    "location": "Caburga, Región La Araucanía",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "postponed",
+    "organizer": "Bicineta / Organización Local",
+    "url": "https://guca.cl/att_tickets/public/e/841/cronoescalada-mtb-vs-trail-running",
+    "registration_url": "https://guca.cl/att_tickets/public/e/841/cronoescalada-mtb-vs-trail-running",
+    "description": "Fecha reprogramada de diciembre a enero. Team D’Toros y la Asociación de Triatlón Pucón, en conjunto con la Coordinación de Deportes Municipal, tienen el agrado de invitar al primer “Desafío de Cronoescalada MTB v/s Trail Running 11K”, que se desarrollará en la comuna de Pucón, sector Playa Negra, Caburgua.",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -38.52165,
+    "lng": -72.44096,
+    "geo": "geocoded"
+  },
+  {
     "id": "gran-fondo-valle-de-elqui-2027",
     "name": "Gran Fondo Valle de Elqui",
     "date": "2027-01-17",
@@ -6000,6 +6065,36 @@
     "source": "tusdesafios",
     "lat": -39.85,
     "lng": -72.8333,
+    "geo": "commune"
+  },
+  {
+    "id": "social-black-tercera-edicion-2027",
+    "name": "Social Black - Tercera Edición",
+    "date": "2027-01-17",
+    "end_date": "2027-01-17",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://welcu.com/social-black/-1lhq",
+    "registration_url": "https://welcu.com/social-black/-1lhq",
+    "description": "Social Black - Tercera Edición. Ciclismo.",
+    "featured": false,
+    "source": "ciclismochile",
+    "lat": -33.4489,
+    "lng": -70.6693,
     "geo": "commune"
   },
   {
@@ -6894,6 +6989,38 @@
     "geo": "geocoded"
   },
   {
+    "id": "brevet-patagonia-torreones-al-picacho-2027",
+    "name": "Brevet Patagonia - Torreones al Picacho",
+    "date": "2027-03-20",
+    "end_date": "2027-03-21",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta",
+      "Gravel"
+    ],
+    "region": "XI",
+    "region_name": "Aysén",
+    "commune": "Coyhaique",
+    "location": "Coyhaique, Región Aysén",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Ripio.cc",
+    "url": "https://www.ripio.cc/brevet-otono-2027",
+    "registration_url": "https://www.ripio.cc/brevet-otono-2027",
+    "description": "Brevet 400 · Brevet 200 · Brevissima 115",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -45.5752,
+    "lng": -72.0662,
+    "geo": "commune"
+  },
+  {
     "id": "gran-fondo-puchuncavi-2027",
     "name": "Gran Fondo Puchuncaví 2027",
     "date": "2027-03-20",
@@ -7594,7 +7721,7 @@
     ],
     "distance_min_km": 250.0,
     "distance_max_km": 555.0,
-    "elevation_gain_m": 0,
+    "elevation_gain_m": 9000,
     "price_type": "paid",
     "status": "open",
     "organizer": "Organización oficial",
