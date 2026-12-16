@@ -301,7 +301,7 @@
   "checked": "2026-12-16"
  },
  "https://mountainbiketour.cl/": {
-  "verdict": "unknown",
+  "verdict": "ok",
   "checked": "2026-12-16"
  },
  "https://outdoorsweek.cl/": {
@@ -521,6 +521,14 @@
   "checked": "2026-11-15"
  },
  "https://wigoo.cl/?id=20261213104250": {
+  "verdict": "ok",
+  "checked": "2026-12-16"
+ },
+ "https://www.aventuraaconcagua.cl/eventos-deportivos/desafio-mtb-penuelas-2027/": {
+  "verdict": "ok",
+  "checked": "2026-12-16"
+ },
+ "https://www.aventuraaconcagua.cl/eventos-deportivos/desafio-mtb-vina-carmen/": {
   "verdict": "ok",
   "checked": "2026-12-16"
  },

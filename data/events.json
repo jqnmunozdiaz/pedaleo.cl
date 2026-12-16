@@ -7342,10 +7342,12 @@
     "commune": "Pucón",
     "location": "Pucón, Región La Araucanía",
     "distances": [
-      "Ver bases"
+      "150 km",
+      "73 km",
+      "30 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
+    "distance_min_km": 30.0,
+    "distance_max_km": 150.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
     "status": "open",
@@ -7420,6 +7422,38 @@
     "lat": -34.98006,
     "lng": -71.22955,
     "geo": "geocoded"
+  },
+  {
+    "id": "desafio-mtb-penuelas-2027",
+    "name": "Desafío MTB Peñuelas",
+    "date": "2027-04-03",
+    "end_date": "2027-04-03",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "V",
+    "region_name": "Valparaíso",
+    "commune": "Reserva Nacional Lago Peñuelas",
+    "location": "Reserva Nacional Lago Peñuelas, Región Valparaíso",
+    "distances": [
+      "50 km",
+      "25 km",
+      "9 km"
+    ],
+    "distance_min_km": 9.0,
+    "distance_max_km": 50.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/desafio-mtb-penuelas-2027",
+    "registration_url": "https://www.aventuraaconcagua.cl/eventos-deportivos/desafio-mtb-penuelas-2027/",
+    "description": "El Desafío MTB Peñuelas 2027 se corre el sábado 3 de abril en la Reserva Nacional Lago Peñuelas, Región de Valparaíso, por senderos y caminos de tierra....",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.0472,
+    "lng": -71.6127,
+    "geo": "commune"
   },
   {
     "id": "gfp-2027",
@@ -8158,6 +8192,39 @@
     "lat": -36.6066,
     "lng": -72.1034,
     "geo": "commune"
+  },
+  {
+    "id": "desafio-mtb-vina-carmen-2027",
+    "name": "Desafío MTB Viña Carmen",
+    "date": "2027-10-16",
+    "end_date": "2027-10-16",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Viña Carmen",
+    "location": "Viña Carmen, Región Metropolitana",
+    "distances": [
+      "40 km",
+      "20 km",
+      "10 km",
+      "2 km"
+    ],
+    "distance_min_km": 2.0,
+    "distance_max_km": 40.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/desafio-mtb-vina-carmen-2027",
+    "registration_url": "https://www.aventuraaconcagua.cl/eventos-deportivos/desafio-mtb-vina-carmen/",
+    "description": "El Desafío MTB Viña Carmen se corre el sábado 16 de octubre de 2027 entre los viñedos de Viña Carmen, en Buin, Región Metropolitana. Organiza Aventura...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.63475,
+    "lng": -70.57179,
+    "geo": "geocoded"
   },
   {
     "id": "gran-fondo-matanzas-2027",
