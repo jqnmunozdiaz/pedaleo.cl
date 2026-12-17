@@ -5948,12 +5948,43 @@
     "geo": "commune"
   },
   {
+    "id": "brevet-fest-valdivia-brm300km-vuelta-al-lago-ranco-300k-2027",
+    "name": "Brevet Fest Valdivia - BRM300km - Vuelta al Lago Ranco 300K",
+    "date": "2027-01-15",
+    "end_date": "2027-01-15",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "300 km"
+    ],
+    "distance_min_km": 300.0,
+    "distance_max_km": 300.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-fest-valdivia-brm300km-vuelta-al-lago-ranco-300k-2027",
+    "registration_url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm300km-vuelta-al-lago-ranco",
+    "description": "Brevet Fest Valdivia - BRM300km - Vuelta al Lago Ranco 300K es una carrera de ciclismo ruta que se realiza el sábado 16 de enero de 2027 a las 08:00 horas en...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
     "id": "brevet-fest-valdivia-brm400km-vuelta-entre-lagos-400k-2027",
     "name": "Brevet Fest Valdivia - BRM400km - Vuelta Entre Lagos 400K",
     "date": "2027-01-15",
     "end_date": "2027-01-15",
     "disciplines": [
-      "Ruta"
+      "Ruta",
+      "Ultra/Bikepacking"
     ],
     "region": "XIV",
     "region_name": "Los Ríos",
@@ -6061,36 +6092,6 @@
     "url": "https://tusdesafios.com/events/brevet-fest-valdivia-brm200km-los-puentes-de-valdivia-200k-2027",
     "registration_url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm200km-los-puentes-de-valdivia",
     "description": "Brevet Fest Valdivia - BRM200km - Los Puentes de Valdivia 200K es una carrera de ciclismo ruta que se realiza el sábado 16 de enero de 2027 a las 08:00 horas...",
-    "featured": false,
-    "source": "tusdesafios",
-    "lat": -39.8142,
-    "lng": -73.2459,
-    "geo": "commune"
-  },
-  {
-    "id": "brevet-fest-valdivia-brm300km-vuelta-al-lago-ranco-300k-2027",
-    "name": "Brevet Fest Valdivia - BRM300km - Vuelta al Lago Ranco 300K",
-    "date": "2027-01-16",
-    "end_date": "2027-01-16",
-    "disciplines": [
-      "Ruta"
-    ],
-    "region": "XIV",
-    "region_name": "Los Ríos",
-    "commune": "Valdivia",
-    "location": "Valdivia, Región Los Ríos",
-    "distances": [
-      "300 km"
-    ],
-    "distance_min_km": 300.0,
-    "distance_max_km": 300.0,
-    "elevation_gain_m": 0,
-    "price_type": "paid",
-    "status": "open",
-    "organizer": "Organización oficial",
-    "url": "https://tusdesafios.com/events/brevet-fest-valdivia-brm300km-vuelta-al-lago-ranco-300k-2027",
-    "registration_url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm300km-vuelta-al-lago-ranco",
-    "description": "Brevet Fest Valdivia - BRM300km - Vuelta al Lago Ranco 300K es una carrera de ciclismo ruta que se realiza el sábado 16 de enero de 2027 a las 08:00 horas en...",
     "featured": false,
     "source": "tusdesafios",
     "lat": -39.8142,
@@ -6497,6 +6498,67 @@
     "geo": "commune"
   },
   {
+    "id": "brevet-200-2027",
+    "name": "Brevet 200",
+    "date": "2027-01-30",
+    "end_date": "2027-01-30",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Chile",
+    "url": "https://brevet.cl/",
+    "registration_url": "https://brevet.cl/",
+    "description": "Pronto más info ...",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-200k-santiago-enero-2027",
+    "name": "Brevet 200K Santiago - Enero",
+    "date": "2027-01-30",
+    "end_date": "2027-01-30",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-200k-santiago-enero-2027",
+    "registration_url": "https://www.brevet.cl",
+    "description": "🚴 El Brevet 200K Santiago - Enero es un desafío de ciclismo de ultradistancia de 200 km con formato randonneur, con salida desde Santiago. Se realizará el...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
     "id": "lake-to-river-2027",
     "name": "Lake to River",
     "date": "2027-01-30",
@@ -6718,6 +6780,37 @@
     "geo": "commune"
   },
   {
+    "id": "brevet-sur-200k-valdivia-febrero-2027",
+    "name": "Brevet Sur 200K Valdivia - Febrero",
+    "date": "2027-02-07",
+    "end_date": "2027-02-07",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "200 km",
+      "100 km"
+    ],
+    "distance_min_km": 100.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-sur-200k-valdivia-febrero-2027",
+    "registration_url": "https://www.brevetsur.com",
+    "description": "🚴 El Brevet Sur 200K Valdivia - Febrero es un desafío de ciclismo de ultradistancia de 200 km con formato randonneur, con salida desde Valdivia. La partida...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
     "id": "bikepacking-odisea-caleta-condor-2-2027",
     "name": "Bikepacking Odisea Caleta Cóndor 2",
     "date": "2027-02-10",
@@ -6745,6 +6838,128 @@
     "source": "bicineta",
     "lat": -39.85,
     "lng": -72.8333,
+    "geo": "commune"
+  },
+  {
+    "id": "antakari-brevet-200k-2027",
+    "name": "Antakari Brevet 200K",
+    "date": "2027-02-13",
+    "end_date": "2027-02-14",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "IV",
+    "region_name": "Coquimbo",
+    "commune": "El Peñón",
+    "location": "El Peñón, Región Coquimbo",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/antakari-brevet-200k-2027",
+    "registration_url": "https://biciados.sumupstore.com/product/brevet-200k-antakari-13-feb",
+    "description": "🚴 El Antakari Brevet 200K es un desafío de ciclismo de ultradistancia de 200 km con formato randonneur, con salida desde El Peñón. La partida es el sábado 13...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -29.9533,
+    "lng": -71.3436,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-300-2027",
+    "name": "Brevet 300",
+    "date": "2027-02-13",
+    "end_date": "2027-02-13",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "300 km"
+    ],
+    "distance_min_km": 300.0,
+    "distance_max_km": 300.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Chile",
+    "url": "https://brevet.cl/",
+    "registration_url": "https://brevet.cl/",
+    "description": "Pronto más info ...",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-300k-santiago-febrero-2027",
+    "name": "Brevet 300K Santiago - Febrero",
+    "date": "2027-02-13",
+    "end_date": "2027-02-13",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "300 km"
+    ],
+    "distance_min_km": 300.0,
+    "distance_max_km": 300.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-300k-santiago-febrero-2027",
+    "registration_url": "https://www.brevet.cl",
+    "description": "🚴 El Brevet 300K Santiago - Febrero es un desafío de ciclismo de ultradistancia de 300 km con formato randonneur, con salida desde Santiago. Se realizará el...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-norte-200-antakari-2027",
+    "name": "Brevet Norte 200 Antakari",
+    "date": "2027-02-13",
+    "end_date": "2027-02-13",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "IV",
+    "region_name": "Coquimbo",
+    "commune": "Coquimbo",
+    "location": "Coquimbo, Región Coquimbo",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Norte",
+    "url": "https://www.instagram.com/brevetnorte/",
+    "registration_url": "https://www.instagram.com/brevetnorte/",
+    "description": "La primera de la serie y nocturna. Luego de Tongoy los participantes conectan Ovalle y suben hacia la Ruta Antakari modo noche. Las estrellas y los cielos acompañarán a l@s randonneurs que se enfrenten a la fecha #1 del calendario.",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -29.9533,
+    "lng": -71.3436,
     "geo": "commune"
   },
   {
@@ -6991,6 +7206,68 @@
     "geo": "commune"
   },
   {
+    "id": "brevet-200k-y-400k-santiago-febrero-2027",
+    "name": "Brevet 200K y 400K Santiago - Febrero",
+    "date": "2027-02-27",
+    "end_date": "2027-02-27",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "400 km",
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 400.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-200k-y-400k-santiago-febrero-2027",
+    "registration_url": "https://www.brevet.cl",
+    "description": "🚴 El Brevet 200K y 400K Santiago - Febrero es un desafío de ciclismo de ultradistancia de 200 y 400 km con formato randonneur, con salida desde Santiago. Se...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-400-200-2027",
+    "name": "Brevet 400/200",
+    "date": "2027-02-27",
+    "end_date": "2027-02-27",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "400 km"
+    ],
+    "distance_min_km": 400.0,
+    "distance_max_km": 400.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Chile",
+    "url": "https://brevet.cl/",
+    "registration_url": "https://brevet.cl/",
+    "description": "Pronto más info ...",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
     "id": "amt-temuco-1-2027",
     "name": "AMT Temuco #1",
     "date": "2027-02-28",
@@ -7176,6 +7453,67 @@
     "geo": "commune"
   },
   {
+    "id": "gravet-200-matanza-2027",
+    "name": "Gravet 200 Matanza",
+    "date": "2027-03-12",
+    "end_date": "2027-03-12",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Matanza",
+    "location": "Matanza, Región Metropolitana",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Chile",
+    "url": "https://brevet.cl/",
+    "registration_url": "https://brevet.cl/",
+    "description": "Prebrevet + 200 km",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -33.9592,
+    "lng": -71.8711,
+    "geo": "commune"
+  },
+  {
+    "id": "gravet-matanza-2027",
+    "name": "Gravet Matanza",
+    "date": "2027-03-12",
+    "end_date": "2027-03-12",
+    "disciplines": [
+      "Gravel"
+    ],
+    "region": "VI",
+    "region_name": "O'Higgins",
+    "commune": "Matanza",
+    "location": "Matanza, Región O'Higgins",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/gravet-matanza-2027",
+    "registration_url": "https://www.brevet.cl",
+    "description": "🚴 El Gravet Matanza es un desafío de ciclismo de ultradistancia de 200 km con formato randonneur, con salida desde Matanza. Se realizará el viernes 12 de...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.9592,
+    "lng": -71.8711,
+    "geo": "commune"
+  },
+  {
     "id": "fecha-1-mtb-tour-2027",
     "name": "Fecha 1 MTB Tour 2027",
     "date": "2027-03-14",
@@ -7280,11 +7618,13 @@
     "commune": "Coyhaique",
     "location": "Coyhaique, Región Aysén",
     "distances": [
-      "Ver bases"
+      "400 km",
+      "200 km",
+      "115 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
-    "elevation_gain_m": 0,
+    "distance_min_km": 115.0,
+    "distance_max_km": 400.0,
+    "elevation_gain_m": 5496,
     "price_type": "paid",
     "status": "open",
     "organizer": "Ripio.cc",
@@ -7394,6 +7734,161 @@
     "geo": "commune"
   },
   {
+    "id": "brevet-200k-y-600k-santiago-marzo-2027",
+    "name": "Brevet 200K y 600K Santiago - Marzo",
+    "date": "2027-03-26",
+    "end_date": "2027-03-26",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "600 km",
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 600.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-200k-y-600k-santiago-marzo-2027",
+    "registration_url": "https://www.brevet.cl",
+    "description": "🚴 El Brevet 200K y 600K Santiago - Marzo es un desafío de ciclismo de ultradistancia de 200 y 600 km con formato randonneur, con salida desde Santiago. Se...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-600-200-2027",
+    "name": "Brevet 600/200",
+    "date": "2027-03-26",
+    "end_date": "2027-03-26",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "600 km"
+    ],
+    "distance_min_km": 600.0,
+    "distance_max_km": 600.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Chile",
+    "url": "https://brevet.cl/",
+    "registration_url": "https://brevet.cl/",
+    "description": "Doble fecha 600 y 200 km",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-sur-300-200-2027",
+    "name": "Brevet Sur 300/200",
+    "date": "2027-03-27",
+    "end_date": "2027-03-28",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "300 km"
+    ],
+    "distance_min_km": 300.0,
+    "distance_max_km": 300.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Sur",
+    "url": "https://brevet.cl/",
+    "registration_url": "https://brevet.cl/",
+    "description": "Pronto más info ...",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-nuble-200-2027",
+    "name": "Brevet Ñuble 200",
+    "date": "2027-03-27",
+    "end_date": "2027-03-27",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "XVI",
+    "region_name": "Ñuble",
+    "commune": "Ñuble",
+    "location": "Ñuble, Región Ñuble",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Ultra Gravel Ñuble",
+    "url": "https://ultragravel.cl/",
+    "registration_url": "https://ultragravel.cl/",
+    "description": "Pronto más información",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -36.6066,
+    "lng": -72.1034,
+    "geo": "region"
+  },
+  {
+    "id": "brevet-sur-200k-valdivia-marzo-2027",
+    "name": "Brevet Sur 200K Valdivia - Marzo",
+    "date": "2027-03-28",
+    "end_date": "2027-03-28",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "200 km",
+      "100 km"
+    ],
+    "distance_min_km": 100.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-sur-200k-valdivia-marzo-2027",
+    "registration_url": "https://www.brevetsur.com",
+    "description": "🚴 El Brevet Sur 200K Valdivia - Marzo es un desafío de ciclismo de ultradistancia de 200 km con formato randonneur, con salida desde Valdivia. La partida es...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
     "id": "carrera-xco-multihogar-2026-2027",
     "name": "Carrera XCO Multihogar 2026",
     "date": "2027-03-28",
@@ -7422,6 +7917,37 @@
     "lat": -34.98006,
     "lng": -71.22955,
     "geo": "geocoded"
+  },
+  {
+    "id": "brevet-norte-300-punitaqui-2027",
+    "name": "Brevet Norte 300 Punitaqui",
+    "date": "2027-04-03",
+    "end_date": "2027-04-03",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "IV",
+    "region_name": "Coquimbo",
+    "commune": "Coquimbo",
+    "location": "Coquimbo, Región Coquimbo",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Norte",
+    "url": "https://www.instagram.com/brevetnorte/",
+    "registration_url": "https://www.instagram.com/brevetnorte/",
+    "description": "Las estrellas y los cielos acompañarán a l@s randonneurs que se enfrenten a la fecha #2 del calendario.",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -29.9533,
+    "lng": -71.3436,
+    "geo": "commune"
   },
   {
     "id": "desafio-mtb-penuelas-2027",
@@ -7517,6 +8043,36 @@
     "source": "tusdesafios",
     "lat": -33.4078,
     "lng": -71.1378,
+    "geo": "commune"
+  },
+  {
+    "id": "punitaqui-brevet-300k-2027",
+    "name": "Punitaqui Brevet 300K",
+    "date": "2027-04-03",
+    "end_date": "2027-04-04",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "IV",
+    "region_name": "Coquimbo",
+    "commune": "El Peñón",
+    "location": "El Peñón, Región Coquimbo",
+    "distances": [
+      "300 km"
+    ],
+    "distance_min_km": 300.0,
+    "distance_max_km": 300.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/punitaqui-brevet-300k-2027",
+    "registration_url": "https://biciados.sumupstore.com/producto/brevet-300k-punitaqui-03-de-abril",
+    "description": "🚴 El Punitaqui Brevet 300K es un desafío de ciclismo de ultradistancia de 300 km con formato randonneur, con salida desde El Peñón. La partida es el sábado 3...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -29.9533,
+    "lng": -71.3436,
     "geo": "commune"
   },
   {
@@ -7766,6 +8322,67 @@
     "geo": "commune"
   },
   {
+    "id": "brevet-400-2027",
+    "name": "Brevet 400",
+    "date": "2027-04-24",
+    "end_date": "2027-04-24",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "400 km"
+    ],
+    "distance_min_km": 400.0,
+    "distance_max_km": 400.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Chile",
+    "url": "https://brevet.cl/",
+    "registration_url": "https://brevet.cl/",
+    "description": "Fecha 400 km Santiago",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-400k-santiago-abril-2027",
+    "name": "Brevet 400K Santiago - Abril",
+    "date": "2027-04-24",
+    "end_date": "2027-04-24",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "400 km"
+    ],
+    "distance_min_km": 400.0,
+    "distance_max_km": 400.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-400k-santiago-abril-2027",
+    "registration_url": "https://www.brevet.cl",
+    "description": "🚴 El Brevet 400K Santiago - Abril es un desafío de ciclismo de ultradistancia de 400 km con formato randonneur, con salida desde Santiago. Se realizará el...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
     "id": "mountainbike-tour-2027-fecha-2",
     "name": "Mountainbike Tour 2027 - Fecha 2",
     "date": "2027-04-25",
@@ -7886,6 +8503,36 @@
     "geo": "commune"
   },
   {
+    "id": "brevet-300k-santiago-mayo-2027",
+    "name": "Brevet 300K Santiago - Mayo",
+    "date": "2027-05-15",
+    "end_date": "2027-05-15",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "300 km"
+    ],
+    "distance_min_km": 300.0,
+    "distance_max_km": 300.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-300k-santiago-mayo-2027",
+    "registration_url": "https://www.brevet.cl",
+    "description": "🚴 El Brevet 300K Santiago - Mayo es un desafío de ciclismo de ultradistancia de 300 km con formato randonneur, con salida desde Santiago. Se realizará el...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
     "id": "amt-renaico-5-2027",
     "name": "AMT Renaico #5",
     "date": "2027-05-16",
@@ -7979,6 +8626,67 @@
     "geo": "geocoded"
   },
   {
+    "id": "brevet-600k-santiago-coquimbo-2027",
+    "name": "Brevet 600K Santiago - Coquimbo",
+    "date": "2027-05-21",
+    "end_date": "2027-05-22",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Rancho Biciados",
+    "location": "Rancho Biciados, Región Metropolitana",
+    "distances": [
+      "600 km"
+    ],
+    "distance_min_km": 600.0,
+    "distance_max_km": 600.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-600k-santiago-coquimbo-2027",
+    "registration_url": "https://biciados.sumupstore.com/producto/brevet-600k-stgo-coquimbo-21-22-mayo",
+    "description": "🚴 El Brevet 600K Santiago - Coquimbo es un desafío de ciclismo de ultradistancia de 600 km con formato randonneur, con salida desde Rancho Biciados,...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "region"
+  },
+  {
+    "id": "brevet-norte-600-stgo-coquimbo-2027",
+    "name": "Brevet Norte 600 Stgo Coquimbo",
+    "date": "2027-05-21",
+    "end_date": "2027-05-22",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "IV",
+    "region_name": "Coquimbo",
+    "commune": "Coquimbo",
+    "location": "Coquimbo, Región Coquimbo",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Norte",
+    "url": "https://www.instagram.com/brevetnorte/",
+    "registration_url": "https://www.instagram.com/brevetnorte/",
+    "description": "Las estrellas y los cielos acompañarán a l@s randonneurs que se enfrenten a la fecha #3 del calendario.",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -29.9533,
+    "lng": -71.3436,
+    "geo": "commune"
+  },
+  {
     "id": "mountainbike-tour-2027-fecha-3",
     "name": "Mountainbike Tour 2027 - Fecha 3",
     "date": "2027-05-30",
@@ -8007,6 +8715,99 @@
     "featured": false,
     "source": "ridechile",
     "location_unverified": true
+  },
+  {
+    "id": "gravet-200-2027",
+    "name": "Gravet 200",
+    "date": "2027-06-12",
+    "end_date": "2027-06-12",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta",
+      "Gravel"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Chile",
+    "url": "https://brevet.cl/",
+    "registration_url": "https://brevet.cl/",
+    "description": "Prebrevet 200 + 200 km + gravet",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-norte-400-combarbala-2027",
+    "name": "Brevet Norte 400 Combarbalá",
+    "date": "2027-06-26",
+    "end_date": "2027-06-27",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "IV",
+    "region_name": "Coquimbo",
+    "commune": "Coquimbo",
+    "location": "Coquimbo, Región Coquimbo",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Norte",
+    "url": "https://www.instagram.com/brevetnorte/",
+    "registration_url": "https://www.instagram.com/brevetnorte/",
+    "description": "Las estrellas y los cielos acompañarán a l@s randonneurs que se enfrenten a la fecha #4 del calendario.",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -29.9533,
+    "lng": -71.3436,
+    "geo": "commune"
+  },
+  {
+    "id": "combarbala-brevet-400k-2027",
+    "name": "Combarbalá Brevet 400K",
+    "date": "2027-06-26",
+    "end_date": "2027-06-27",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "IV",
+    "region_name": "Coquimbo",
+    "commune": "Combarbalá",
+    "location": "Combarbalá, Región Coquimbo",
+    "distances": [
+      "400 km"
+    ],
+    "distance_min_km": 400.0,
+    "distance_max_km": 400.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/combarbala-brevet-400k-2027",
+    "registration_url": "https://biciados.sumupstore.com/producto/brevet-400k-combarbala-26-de-junio",
+    "description": "🚴 El Combarbalá Brevet 400K es un desafío de ciclismo de ultradistancia de 400 km con formato randonneur, con salida desde Combarbalá. La partida es el...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -29.9533,
+    "lng": -71.3436,
+    "geo": "commune"
   },
   {
     "id": "mountainbike-tour-2027-fecha-4",
@@ -8039,6 +8840,36 @@
     "location_unverified": true
   },
   {
+    "id": "brevet-200k-santiago-septiembre-2027",
+    "name": "Brevet 200K Santiago - Septiembre",
+    "date": "2027-09-04",
+    "end_date": "2027-09-04",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-200k-santiago-septiembre-2027",
+    "registration_url": "https://www.brevet.cl",
+    "description": "🚴 El Brevet 200K Santiago - Septiembre es un desafío de ciclismo de ultradistancia de 200 km con formato randonneur, con salida desde Santiago. Se realizará...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
     "id": "desafio-chile-by-la-vuelta-2027",
     "name": "Desafío Chile by La Vuelta",
     "date": "2027-09-05",
@@ -8069,6 +8900,66 @@
     "lat": -34.64032,
     "lng": -71.36613,
     "geo": "geocoded"
+  },
+  {
+    "id": "brevet-sur-300k-valdivia-septiembre-2027",
+    "name": "Brevet Sur 300K Valdivia - Septiembre",
+    "date": "2027-09-25",
+    "end_date": "2027-09-25",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "300 km"
+    ],
+    "distance_min_km": 300.0,
+    "distance_max_km": 300.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-sur-300k-valdivia-septiembre-2027",
+    "registration_url": "https://www.brevetsur.com",
+    "description": "🚴 El Brevet Sur 300K Valdivia - Septiembre es un desafío de ciclismo de ultradistancia de 300 km con formato randonneur, con salida desde Valdivia. Se...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-sur-200k-valdivia-septiembre-2027",
+    "name": "Brevet Sur 200K Valdivia - Septiembre",
+    "date": "2027-09-26",
+    "end_date": "2027-09-26",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-sur-200k-valdivia-septiembre-2027",
+    "registration_url": "https://www.brevetsur.com",
+    "description": "🚴 El Brevet Sur 200K Valdivia - Septiembre es un desafío de ciclismo de ultradistancia de 200 km con formato randonneur, con salida desde Valdivia. Se...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
   },
   {
     "id": "gfny-chile-2027",
@@ -8191,6 +9082,66 @@
     "source": "tusdesafios",
     "lat": -36.6066,
     "lng": -72.1034,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-nuble-200k-octubre-2027",
+    "name": "Brevet Ñuble 200K - Octubre",
+    "date": "2027-10-10",
+    "end_date": "2027-10-10",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XVI",
+    "region_name": "Ñuble",
+    "commune": "Ñuble",
+    "location": "Ñuble, Región Ñuble",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-nuble-200k-octubre-2027",
+    "registration_url": "https://ultragravel.cl",
+    "description": "🚴 El Brevet Ñuble 200K - Octubre es un desafío de ciclismo de ultradistancia de 200 km con formato randonneur, con salida desde Ñuble. Se realizará el...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -36.6066,
+    "lng": -72.1034,
+    "geo": "region"
+  },
+  {
+    "id": "brevet-300k-santiago-octubre-2027",
+    "name": "Brevet 300K Santiago - Octubre",
+    "date": "2027-10-16",
+    "end_date": "2027-10-16",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "300 km"
+    ],
+    "distance_min_km": 300.0,
+    "distance_max_km": 300.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-300k-santiago-octubre-2027",
+    "registration_url": "https://www.brevet.cl",
+    "description": "🚴 El Brevet 300K Santiago - Octubre es un desafío de ciclismo de ultradistancia de 300 km con formato randonneur, con salida desde Santiago. Se realizará el...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
     "geo": "commune"
   },
   {
@@ -8351,6 +9302,127 @@
     "geo": "commune"
   },
   {
+    "id": "brevet-400k-santiago-noviembre-2027",
+    "name": "Brevet 400K Santiago - Noviembre",
+    "date": "2027-11-20",
+    "end_date": "2027-11-20",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "400 km"
+    ],
+    "distance_min_km": 400.0,
+    "distance_max_km": 400.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-400k-santiago-noviembre-2027",
+    "registration_url": "https://www.brevet.cl",
+    "description": "🚴 El Brevet 400K Santiago - Noviembre es un desafío de ciclismo de ultradistancia de 400 km con formato randonneur, con salida desde Santiago. Se realizará...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-sur-600-flecha-veloz-2027",
+    "name": "Brevet Sur 600 Flecha Veloz",
+    "date": "2027-11-20",
+    "end_date": "2027-11-20",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Sur",
+    "url": "https://brevet.cl/",
+    "registration_url": "https://brevet.cl/",
+    "description": "Pronto más info ...",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-sur-600k-valdivia-noviembre-2027",
+    "name": "Brevet Sur 600K Valdivia - Noviembre",
+    "date": "2027-11-20",
+    "end_date": "2027-11-20",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "600 km"
+    ],
+    "distance_min_km": 600.0,
+    "distance_max_km": 600.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-sur-600k-valdivia-noviembre-2027",
+    "registration_url": "https://www.brevetsur.com",
+    "description": "🚴 El Brevet Sur 600K Valdivia - Noviembre es un desafío de ciclismo de ultradistancia de 600 km con formato randonneur, con salida desde Valdivia. Se...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
+    "id": "flecha-veloz-valdivia-2027",
+    "name": "Flecha Veloz Valdivia",
+    "date": "2027-11-20",
+    "end_date": "2027-11-20",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/flecha-veloz-valdivia-2027",
+    "registration_url": "https://www.brevetsur.com",
+    "description": "🚴 La Flecha Veloz Valdivia es un desafío de ciclismo de ultradistancia con formato randonneur, con salida desde Valdivia. Se realizará el sábado 20 de...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
+  },
+  {
     "id": "across-andes-volcano-edition-2027",
     "name": "Across Andes Volcano Edition",
     "date": "2027-11-21",
@@ -8379,6 +9451,37 @@
     "source": "tusdesafios",
     "lat": -39.2822,
     "lng": -71.9744,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-coyhaique-200-2027",
+    "name": "Brevet Coyhaique 200",
+    "date": "2027-11-21",
+    "end_date": "2027-11-21",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "XI",
+    "region_name": "Aysén",
+    "commune": "Coyhaique",
+    "location": "Coyhaique, Región Aysén",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Ripio.cc",
+    "url": "https://brevet.cl/",
+    "registration_url": "https://brevet.cl/",
+    "description": "Pronto más info ...",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -45.5752,
+    "lng": -72.0662,
     "geo": "commune"
   },
   {
@@ -8412,6 +9515,37 @@
     "lat": -39.85,
     "lng": -72.8333,
     "geo": "commune"
+  },
+  {
+    "id": "brevet-nuble-300-2027",
+    "name": "Brevet Ñuble 300",
+    "date": "2027-11-27",
+    "end_date": "2027-11-27",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "XVI",
+    "region_name": "Ñuble",
+    "commune": "Ñuble",
+    "location": "Ñuble, Región Ñuble",
+    "distances": [
+      "300 km"
+    ],
+    "distance_min_km": 300.0,
+    "distance_max_km": 300.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Ultra Gravel Ñuble",
+    "url": "https://ultragravel.cl/",
+    "registration_url": "https://ultragravel.cl/",
+    "description": "Pronto más información",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -36.6066,
+    "lng": -72.1034,
+    "geo": "region"
   },
   {
     "id": "campeonato-panamericano-de-gravel-2027",
@@ -8504,5 +9638,66 @@
     "lat": -34.95755,
     "lng": -70.4368,
     "geo": "geocoded"
+  },
+  {
+    "id": "brevet-200k-santiago-diciembre-2027",
+    "name": "Brevet 200K Santiago - Diciembre",
+    "date": "2027-12-19",
+    "end_date": "2027-12-19",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/brevet-200k-santiago-diciembre-2027",
+    "registration_url": "https://www.brevet.cl",
+    "description": "🚴 El Brevet 200K Santiago - Diciembre es un desafío de ciclismo de ultradistancia de 200 km con formato randonneur, con salida desde Santiago. Se realizará...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-sur-600-2027",
+    "name": "Brevet Sur 600",
+    "date": "2027-12-27",
+    "end_date": "2027-12-27",
+    "disciplines": [
+      "Ultra/Bikepacking",
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "600 km"
+    ],
+    "distance_min_km": 600.0,
+    "distance_max_km": 600.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Brevet Sur",
+    "url": "https://brevet.cl/",
+    "registration_url": "https://brevet.cl/",
+    "description": "Pronto más info ...",
+    "featured": false,
+    "source": "bicineta",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "geo": "commune"
   }
 ]
