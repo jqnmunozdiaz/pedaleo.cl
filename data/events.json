@@ -432,36 +432,6 @@
     "geo": "commune"
   },
   {
-    "id": "tour-dh-cup-los-rios-5-lanco-2026",
-    "name": "Tour DH Cup Los Ríos #5 Lanco",
-    "date": "2026-10-10",
-    "end_date": "2026-10-11",
-    "disciplines": [
-      "MTB"
-    ],
-    "region": "XIV",
-    "region_name": "Los Ríos",
-    "commune": "Lanco",
-    "location": "Lanco - X. Los Lagos",
-    "distances": [
-      "Ver bases"
-    ],
-    "distance_min_km": null,
-    "distance_max_km": null,
-    "elevation_gain_m": 0,
-    "price_type": "paid",
-    "status": "open",
-    "organizer": "Tour DH Cup Los Ríos",
-    "url": "https://www.instagram.com/losriosdhcup/",
-    "registration_url": "https://www.instagram.com/losriosdhcup/",
-    "description": "🌲⛰️ Pistas rápidas, técnicas , físicas y de buen Desnivel 💎\r\n⚡ Corredores al límite\r\n🔊 Ambiente de...",
-    "featured": false,
-    "source": "bicineta",
-    "lat": -39.4475,
-    "lng": -72.7889,
-    "geo": "commune"
-  },
-  {
     "id": "5to-desafio-zona-7-2026",
     "name": "5to Desafío Zona 7",
     "date": "2026-10-11",
@@ -5333,18 +5303,18 @@
     "geo": "geocoded"
   },
   {
-    "id": "tour-dh-cup-los-rios-5-lanco-2026-2026-12-19",
+    "id": "tour-dh-cup-los-rios-5-lanco-2026",
     "name": "Tour DH Cup Los Ríos #5 Lanco",
     "date": "2026-12-19",
     "end_date": "2026-12-20",
     "disciplines": [
-      "Enduro",
-      "MTB"
+      "MTB",
+      "Enduro"
     ],
     "region": "XIV",
     "region_name": "Los Ríos",
     "commune": "Lanco",
-    "location": "Lanco, Región Los Ríos",
+    "location": "Lanco - X. Los Lagos",
     "distances": [
       "Ver bases"
     ],
@@ -5356,7 +5326,7 @@
     "organizer": "Tour DH Cup Los Ríos",
     "url": "https://www.instagram.com/losriosdhcup/",
     "registration_url": "https://www.instagram.com/losriosdhcup/",
-    "description": "🌲⛰️ Pistas rápidas, técnicas , físicas y de buen Desnivel 💎 ⚡ Corredores al límite 🔊 Ambiente de carrera real",
+    "description": "🌲⛰️ Pistas rápidas, técnicas , físicas y de buen Desnivel 💎\r\n⚡ Corredores al límite\r\n🔊 Ambiente de...",
     "featured": false,
     "source": "bicineta",
     "lat": -39.4475,
