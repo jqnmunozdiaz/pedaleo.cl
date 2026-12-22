@@ -5546,6 +5546,66 @@
     "geo": "geocoded"
   },
   {
+    "id": "full-moon-ride-2-0-2026",
+    "name": "Full Moon Ride 2.0",
+    "date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Vitacura",
+    "location": "Vitacura, Región Metropolitana",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://welcu.com/wattsco/full-moon-ride-20",
+    "registration_url": "https://welcu.com/wattsco/full-moon-ride-20",
+    "description": "Full Moon Ride 2.0. Ciclismo.",
+    "featured": false,
+    "source": "ciclismochile",
+    "lat": -33.38711,
+    "lng": -70.57645,
+    "geo": "geocoded"
+  },
+  {
+    "id": "festive-ride-2026",
+    "name": "Festive Ride 2026",
+    "date": "2026-12-26",
+    "end_date": "2026-12-26",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Vitacura",
+    "location": "Vitacura, Región Metropolitana",
+    "distances": [
+      "50 km"
+    ],
+    "distance_min_km": 50.0,
+    "distance_max_km": 50.0,
+    "elevation_gain_m": 1000,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://welcu.com/all4bikers/festive-ride-2026",
+    "registration_url": "https://welcu.com/all4bikers/festive-ride-2026",
+    "description": "Festive Ride 2026. Ciclismo.",
+    "featured": false,
+    "source": "ciclismochile",
+    "lat": -33.38711,
+    "lng": -70.57645,
+    "geo": "geocoded"
+  },
+  {
     "id": "m1f-social-2026",
     "name": "M1F-SOCIAL 2026",
     "date": "2026-12-26",
@@ -5697,6 +5757,36 @@
     "geo": "commune"
   },
   {
+    "id": "social-ride-x-mauna-pucon-2027",
+    "name": "Social Ride x Mauna- Pucón 2027",
+    "date": "2027-01-08",
+    "end_date": "2027-01-08",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "IX",
+    "region_name": "La Araucanía",
+    "commune": "Pucón",
+    "location": "Pucón, Región La Araucanía",
+    "distances": [
+      "40 km"
+    ],
+    "distance_min_km": 40.0,
+    "distance_max_km": 40.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://welcu.com/mauna-apparel/social-ride-x-mauna-pucon-2027",
+    "registration_url": "https://welcu.com/mauna-apparel/social-ride-x-mauna-pucon-2027",
+    "description": "Social Ride x Mauna- Pucón 2027. Ciclismo.",
+    "featured": false,
+    "source": "ciclismochile",
+    "lat": -39.2822,
+    "lng": -71.9744,
+    "geo": "commune"
+  },
+  {
     "id": "vuelta-ciclista-de-la-leche-2027",
     "name": "Vuelta Ciclista de la Leche",
     "date": "2027-01-08",
@@ -5756,6 +5846,37 @@
     "lat": -33.0472,
     "lng": -71.6127,
     "geo": "commune"
+  },
+  {
+    "id": "candelaria-race-cup-2027",
+    "name": "Candelaria Race Cup",
+    "date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "disciplines": [
+      "MTB",
+      "Enduro"
+    ],
+    "region": "VIII",
+    "region_name": "Biobío",
+    "commune": "Fundo Candelaria",
+    "location": "Fundo Candelaria, Región Biobío",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/candelaria-race-cup-2027",
+    "registration_url": "https://cronometrajeinstantaneo.com/sitios/candelaria-race-cup-2027",
+    "description": "Candelaria Race Cup es una competencia de Mountain Bike, Enduro/DH que se realiza el sábado 9 y domingo 10 de enero de 2027 en Fundo Candelaria, sector...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -36.827,
+    "lng": -73.0503,
+    "geo": "region"
   },
   {
     "id": "13-rally-kingkona-mtb-2027",
@@ -6780,6 +6901,36 @@
     "source": "tusdesafios",
     "lat": -39.2822,
     "lng": -71.9744,
+    "geo": "commune"
+  },
+  {
+    "id": "brevet-200-los-puentes-de-valdivia-2027",
+    "name": "BREVET 200 Los puentes de Valdivia",
+    "date": "2027-02-07",
+    "end_date": "2027-02-07",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://welcu.com/ciclismoenvaldivia/lospuentesdevaldivia",
+    "registration_url": "https://welcu.com/ciclismoenvaldivia/lospuentesdevaldivia",
+    "description": "BREVET 200 Los puentes de Valdivia. Ciclismo.",
+    "featured": false,
+    "source": "ciclismochile",
+    "lat": -39.8142,
+    "lng": -73.2459,
     "geo": "commune"
   },
   {
