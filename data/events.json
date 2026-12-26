@@ -8475,6 +8475,36 @@
     "geo": "geocoded"
   },
   {
+    "id": "atacama-spirits-gravel-race-2027",
+    "name": "Atacama Spirits Gravel Race",
+    "date": "2027-04-18",
+    "end_date": "2027-04-25",
+    "disciplines": [
+      "Gravel"
+    ],
+    "region": "II",
+    "region_name": "Antofagasta",
+    "commune": "Taltal",
+    "location": "Taltal, Región Antofagasta",
+    "distances": [
+      "650 km"
+    ],
+    "distance_min_km": 650.0,
+    "distance_max_km": 650.0,
+    "elevation_gain_m": 8000,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/atacama-spirits-gravel-race-2027",
+    "registration_url": "https://atacamaspirits.com/gravelrace/inscripcion/",
+    "description": "La cuarta edición de Atacama Spirits Gravel Race está anunciada por la organización del 18 al 25 de abril de 2027 en la Región de Antofagasta. La prueba de...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -23.6509,
+    "lng": -70.3975,
+    "geo": "commune"
+  },
+  {
     "id": "gran-fondo-curacavi-2027",
     "name": "Gran Fondo Curacaví 2027",
     "date": "2027-04-18",
@@ -9205,6 +9235,37 @@
     "source": "tusdesafios",
     "lat": -33.0472,
     "lng": -71.6127,
+    "geo": "commune"
+  },
+  {
+    "id": "uci-gravel-world-series-chile-2027",
+    "name": "UCI Gravel World Series Chile",
+    "date": "2027-10-02",
+    "end_date": "2027-10-02",
+    "disciplines": [
+      "Gravel"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Valdivia",
+    "location": "Valdivia, Región Los Ríos",
+    "distances": [
+      "100 km",
+      "58 km"
+    ],
+    "distance_min_km": 58.0,
+    "distance_max_km": 100.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/uci-gravel-world-series-chile-2026",
+    "registration_url": "https://ucigravelworldseries.com/en/gravel-chile",
+    "description": "UCI Gravel World Series Chile es una carrera de gravel con distancias de 58K y 100K, el sábado 2 de octubre de 2027 a las 08:00 h, en Valdivia, región de Los...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.8142,
+    "lng": -73.2459,
     "geo": "commune"
   },
   {
