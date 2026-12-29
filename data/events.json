@@ -6297,10 +6297,11 @@
     "commune": "Collipulli",
     "location": "Collipulli, Región La Araucanía",
     "distances": [
-      "Ver bases"
+      "48 km",
+      "24 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
+    "distance_min_km": 24.0,
+    "distance_max_km": 48.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
     "status": "open",
@@ -6592,6 +6593,36 @@
     "geo": "commune"
   },
   {
+    "id": "copa-internacional-xco-nevados-de-chillan-2027",
+    "name": "Copa Internacional XCO Nevados de Chillán",
+    "date": "2027-01-29",
+    "end_date": "2027-01-31",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "XVI",
+    "region_name": "Ñuble",
+    "commune": "Nevados de Chillán",
+    "location": "Nevados de Chillán, Región Ñuble",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/copa-internacional-xco-nevados-de-chillan-2027",
+    "registration_url": "https://www.uci.org/competition-details/2027/MTB/80445",
+    "description": "Copa Internacional XCO Nevados de Chillán se realizará del 29 al 31 de enero de 2027 en Nevados de Chillán. Figura en el calendario oficial de la Unión...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -36.9067,
+    "lng": -71.4167,
+    "geo": "commune"
+  },
+  {
     "id": "uci-mtb-xco-2027-chile",
     "name": "UCI MTB XCO 2027 - CHILE",
     "date": "2027-01-29",
@@ -6842,6 +6873,36 @@
     "geo": "commune"
   },
   {
+    "id": "copa-internacional-xco-talcahuano-by-armada-de-chile-2027",
+    "name": "Copa Internacional XCO Talcahuano by Armada de Chile",
+    "date": "2027-02-05",
+    "end_date": "2027-02-07",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "VIII",
+    "region_name": "Biobío",
+    "commune": "Club Naval de Campo Tumbes",
+    "location": "Club Naval de Campo Tumbes, Región Biobío",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/copa-internacional-xco-talcahuano-by-armada-de-chile-2027",
+    "registration_url": "https://www.uci.org/competition-details/2027/MTB/80468",
+    "description": "Copa Internacional XCO Talcahuano by Armada de Chile se realizará del 5 al 7 de febrero de 2027 en Club Naval de Campo Tumbes. Figura en el calendario...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -36.69835,
+    "lng": -73.11554,
+    "geo": "geocoded"
+  },
+  {
     "id": "brevet-400-de-mar-a-bosque-de-quilin-2027",
     "name": "BREVET 400 DE MAR A BOSQUE DE QUILIN",
     "date": "2027-02-06",
@@ -7022,6 +7083,36 @@
     "source": "bicineta",
     "lat": -39.85,
     "lng": -72.8333,
+    "geo": "commune"
+  },
+  {
+    "id": "campeonato-nacional-de-mountain-bike-xco-xcc-xce-2027",
+    "name": "Campeonato Nacional de Mountain Bike XCO XCC XCE",
+    "date": "2027-02-12",
+    "end_date": "2027-02-14",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/campeonato-nacional-de-mountain-bike-xco-xcc-xce-2027",
+    "registration_url": "https://www.uci.org/competition-details/2027/MTB/80289",
+    "description": "Campeonato Nacional de Mountain Bike XCO XCC XCE se realizará del 12 al 14 de febrero de 2027 en Santiago. Figura en el calendario oficial de la Unión...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
     "geo": "commune"
   },
   {
@@ -7312,11 +7403,12 @@
     "commune": "Caramávida",
     "location": "Caramávida, Región Biobío",
     "distances": [
-      "Ver bases"
+      "44 km",
+      "12 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
-    "elevation_gain_m": 0,
+    "distance_min_km": 12.0,
+    "distance_max_km": 44.0,
+    "elevation_gain_m": 1500,
     "price_type": "paid",
     "status": "open",
     "organizer": "Bicineta / Organización Local",
@@ -7513,10 +7605,40 @@
     "geo": "region"
   },
   {
+    "id": "valdivia-bikefest-copa-internacional-xco-2027",
+    "name": "Valdivia Bikefest Copa Internacional XCO",
+    "date": "2027-03-05",
+    "end_date": "2027-03-07",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Alonso Doce 998",
+    "location": "Alonso Doce 998, Región Los Ríos",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/valdivia-bikefest-copa-internacional-xco-2027",
+    "registration_url": "https://www.uci.org/competition-details/2027/MTB/81081",
+    "description": "La Copa Internacional XCO de Valdivia Bikefest se disputará del 5 al 7 de marzo de 2027 en Valdivia, Región de Los Ríos. Modalidades y categorías...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.83391,
+    "lng": -73.19913,
+    "geo": "geocoded"
+  },
+  {
     "id": "final-frontier-patagonia-2027",
     "name": "Final Frontier Patagonia 2027",
     "date": "2027-03-06",
-    "end_date": "2027-03-06",
+    "end_date": "2027-03-21",
     "disciplines": [
       "Cicloturismo",
       "Ultra/Bikepacking",
@@ -7915,6 +8037,37 @@
     "source": "ridechile",
     "lat": -39.2822,
     "lng": -71.9744,
+    "geo": "commune"
+  },
+  {
+    "id": "mundial-master-uci-mountain-bike-nevados-de-chillan-2027",
+    "name": "Mundial Master UCI Mountain Bike Nevados de Chillán",
+    "date": "2027-03-24",
+    "end_date": "2027-03-28",
+    "disciplines": [
+      "MTB",
+      "Enduro"
+    ],
+    "region": "XVI",
+    "region_name": "Ñuble",
+    "commune": "Nevados de Chillán",
+    "location": "Nevados de Chillán, Región Ñuble",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/mundial-master-uci-mountain-bike-nevados-de-chillan-2027",
+    "registration_url": "https://www.nevadosdechillan.com/mundial-uci",
+    "description": "El Mundial Master UCI de Mountain Bike 2027 tendrá lugar en Nevados de Chillán, comuna de Pinto, Región de Ñuble. Las competencias están programadas del 24...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -36.9067,
+    "lng": -71.4167,
     "geo": "commune"
   },
   {
@@ -8412,6 +8565,37 @@
     "featured": false,
     "source": "guca",
     "location_unverified": true
+  },
+  {
+    "id": "serie-continental-uci-downhill-santiago-2027",
+    "name": "Serie Continental UCI Downhill Santiago",
+    "date": "2027-04-16",
+    "end_date": "2027-04-18",
+    "disciplines": [
+      "MTB",
+      "Enduro"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Santiago",
+    "location": "Santiago, Región Metropolitana",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/serie-continental-uci-downhill-santiago-2027",
+    "registration_url": "https://www.uci.org/competition-details/2027/MTB/81160",
+    "description": "La Serie Continental UCI de Downhill llega a Santiago del 16 al 18 de abril de 2027. La competencia internacional forma parte del calendario de mountain bike...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "geo": "commune"
   },
   {
     "id": "amt-cherquenco-3-2027",
@@ -9054,6 +9238,37 @@
     "location_unverified": true
   },
   {
+    "id": "campeonato-nacional-downhill-licanten-2027",
+    "name": "Campeonato Nacional Downhill Licantén",
+    "date": "2027-07-17",
+    "end_date": "2027-07-18",
+    "disciplines": [
+      "MTB",
+      "Enduro"
+    ],
+    "region": "VII",
+    "region_name": "Maule",
+    "commune": "Licantén",
+    "location": "Licantén, Región Maule",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/campeonato-nacional-downhill-licanten-2027",
+    "registration_url": "https://www.uci.org/competition-details/2027/MTB/80310",
+    "description": "El Campeonato Nacional de Downhill 2027 está previsto para el 17 y 18 de julio en Licantén, Región del Maule, según la Unión Ciclista Internacional....",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -34.98569,
+    "lng": -71.98459,
+    "geo": "geocoded"
+  },
+  {
     "id": "brevet-200k-santiago-septiembre-2027",
     "name": "Brevet 200K Santiago - Septiembre",
     "date": "2027-09-04",
@@ -9113,6 +9328,36 @@
     "source": "ridechile",
     "lat": -34.64032,
     "lng": -71.36613,
+    "geo": "geocoded"
+  },
+  {
+    "id": "copa-internacional-xco-santiago-2027",
+    "name": "Copa Internacional XCO Santiago",
+    "date": "2027-09-10",
+    "end_date": "2027-09-12",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "RM",
+    "region_name": "Metropolitana",
+    "commune": "Parque de la Chilenidad",
+    "location": "Parque de la Chilenidad, Región Metropolitana",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/copa-internacional-xco-santiago-2027",
+    "registration_url": "https://www.uci.org/competition-details/2027/MTB/80459",
+    "description": "La Copa Internacional XCO Santiago está programada del 10 al 12 de septiembre de 2027 en el Parque de la Chilenidad, Lo Barnechea, Región Metropolitana....",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.35643,
+    "lng": -70.49528,
     "geo": "geocoded"
   },
   {
@@ -9296,6 +9541,36 @@
     "source": "tusdesafios",
     "lat": -40.3167,
     "lng": -72.4833,
+    "geo": "commune"
+  },
+  {
+    "id": "copa-internacional-xco-cmpc-angol-2027",
+    "name": "Copa Internacional XCO CMPC Angol",
+    "date": "2027-10-08",
+    "end_date": "2027-10-10",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "IX",
+    "region_name": "La Araucanía",
+    "commune": "Angol",
+    "location": "Angol, Región La Araucanía",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/copa-internacional-xco-cmpc-angol-2027",
+    "registration_url": "https://www.uci.org/competition-details/2027/MTB/80473",
+    "description": "Angol recibirá la Copa Internacional XCO CMPC del 8 al 10 de octubre de 2027, con competencias de cross-country de mountain bike en la Región de la...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -37.7989,
+    "lng": -72.7139,
     "geo": "commune"
   },
   {
