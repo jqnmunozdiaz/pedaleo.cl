@@ -7026,6 +7026,37 @@
     "geo": "commune"
   },
   {
+    "id": "dh-maihue-2027",
+    "name": "DH Maihue",
+    "date": "2027-02-07",
+    "end_date": "2027-02-07",
+    "disciplines": [
+      "MTB",
+      "Enduro"
+    ],
+    "region": "XIV",
+    "region_name": "Los Ríos",
+    "commune": "Maihue",
+    "location": "Maihue, Región Los Ríos",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/dh-maihue-2027",
+    "registration_url": "https://cronometrajeinstantaneo.com/sitios/dh-maihue-2027",
+    "description": "DH Maihue se realizará el domingo 7 de febrero de 2027 en Maihue, comuna de Futrono, Región de Los Ríos. La competencia de descenso MTB figura en el...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -40.54508,
+    "lng": -72.81313,
+    "geo": "geocoded"
+  },
+  {
     "id": "pre-brevet-febrero-2027",
     "name": "Pre brevet febrero 2027",
     "date": "2027-02-07",
@@ -7569,6 +7600,36 @@
     "description": "¡Comienza la cuenta regresiva para una nueva temporada del Araucanía Mountainbike Tour 2027!",
     "featured": false,
     "source": "bicineta",
+    "lat": -38.7359,
+    "lng": -72.5904,
+    "geo": "commune"
+  },
+  {
+    "id": "araucania-mountainbike-tour-temuco-2027",
+    "name": "Araucanía Mountainbike Tour - Temuco",
+    "date": "2027-02-28",
+    "end_date": "2027-02-28",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "IX",
+    "region_name": "La Araucanía",
+    "commune": "Temuco",
+    "location": "Temuco, Región La Araucanía",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/araucania-mountainbike-tour-temuco-2027",
+    "registration_url": "https://www.instagram.com/araucaniamountainbiketour/p/DgyXvsdJXFh/",
+    "description": "La primera fecha de Araucanía Mountainbike Tour 2027 se disputa en Temuco, Región de la Araucanía. Forma parte de la temporada de ciclismo de montaña...",
+    "featured": false,
+    "source": "tusdesafios",
     "lat": -38.7359,
     "lng": -72.5904,
     "geo": "commune"
@@ -8443,6 +8504,36 @@
     "geo": "commune"
   },
   {
+    "id": "araucania-mountainbike-tour-pucon-2027",
+    "name": "Araucanía Mountainbike Tour - Pucón",
+    "date": "2027-04-04",
+    "end_date": "2027-04-04",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "IX",
+    "region_name": "La Araucanía",
+    "commune": "Pucón",
+    "location": "Pucón, Región La Araucanía",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/araucania-mountainbike-tour-pucon-2027",
+    "registration_url": "https://www.instagram.com/araucaniamountainbiketour/p/DgyXvsdJXFh/",
+    "description": "La segunda fecha de Araucanía Mountainbike Tour 2027 se disputa en Pucón, Región de la Araucanía. Forma parte de la temporada de ciclismo de montaña...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -39.2822,
+    "lng": -71.9744,
+    "geo": "commune"
+  },
+  {
     "id": "del-fuego-gravel-race-2027",
     "name": "Del Fuego Gravel Race 2027",
     "date": "2027-04-10",
@@ -8623,6 +8714,36 @@
     "description": "¡Comienza la cuenta regresiva para una nueva temporada del Araucanía Mountainbike Tour 2027!",
     "featured": false,
     "source": "bicineta",
+    "lat": -38.68563,
+    "lng": -72.00386,
+    "geo": "geocoded"
+  },
+  {
+    "id": "araucania-mountainbike-tour-cherquenco-2027",
+    "name": "Araucanía Mountainbike Tour - Cherquenco",
+    "date": "2027-04-18",
+    "end_date": "2027-04-18",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "IX",
+    "region_name": "La Araucanía",
+    "commune": "Cherquenco",
+    "location": "Cherquenco, Región La Araucanía",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/araucania-mountainbike-tour-cherquenco-2027",
+    "registration_url": "https://www.instagram.com/araucaniamountainbiketour/p/DgyXvsdJXFh/",
+    "description": "La tercera fecha de Araucanía Mountainbike Tour 2027 se disputa en Cherquenco, Región de la Araucanía. Forma parte de la temporada de ciclismo de montaña...",
+    "featured": false,
+    "source": "tusdesafios",
     "lat": -38.68563,
     "lng": -72.00386,
     "geo": "geocoded"
@@ -8901,6 +9022,36 @@
     "geo": "commune"
   },
   {
+    "id": "araucania-mountainbike-tour-angol-2027",
+    "name": "Araucanía Mountainbike Tour - Angol",
+    "date": "2027-05-02",
+    "end_date": "2027-05-02",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "IX",
+    "region_name": "La Araucanía",
+    "commune": "Angol",
+    "location": "Angol, Región La Araucanía",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/araucania-mountainbike-tour-angol-2027",
+    "registration_url": "https://www.instagram.com/araucaniamountainbiketour/p/DgyXvsdJXFh/",
+    "description": "La cuarta fecha de Araucanía Mountainbike Tour 2027 se disputa en Angol, Región de la Araucanía. Forma parte de la temporada de ciclismo de montaña anunciada...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -37.7989,
+    "lng": -72.7139,
+    "geo": "commune"
+  },
+  {
     "id": "brevet-300k-santiago-mayo-2027",
     "name": "Brevet 300K Santiago - Mayo",
     "date": "2027-05-15",
@@ -8956,6 +9107,36 @@
     "description": "¡Comienza la cuenta regresiva para una nueva temporada del Araucanía Mountainbike Tour 2027!",
     "featured": false,
     "source": "bicineta",
+    "lat": -37.67171,
+    "lng": -72.58326,
+    "geo": "geocoded"
+  },
+  {
+    "id": "araucania-mountainbike-tour-renaico-2027",
+    "name": "Araucanía Mountainbike Tour - Renaico",
+    "date": "2027-05-16",
+    "end_date": "2027-05-16",
+    "disciplines": [
+      "MTB"
+    ],
+    "region": "IX",
+    "region_name": "La Araucanía",
+    "commune": "Renaico",
+    "location": "Renaico, Región La Araucanía",
+    "distances": [
+      "Ver bases"
+    ],
+    "distance_min_km": null,
+    "distance_max_km": null,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/araucania-mountainbike-tour-renaico-2027",
+    "registration_url": "https://www.instagram.com/araucaniamountainbiketour/p/DgyXvsdJXFh/",
+    "description": "La quinta fecha de Araucanía Mountainbike Tour 2027 se disputa en Renaico, Región de la Araucanía. Forma parte de la temporada de ciclismo de montaña...",
+    "featured": false,
+    "source": "tusdesafios",
     "lat": -37.67171,
     "lng": -72.58326,
     "geo": "geocoded"
