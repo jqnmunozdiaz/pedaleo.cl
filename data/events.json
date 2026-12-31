@@ -5923,10 +5923,10 @@
     "commune": "Iloca",
     "location": "Iloca - VII. Maule",
     "distances": [
-      "Ver bases"
+      "145 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
+    "distance_min_km": 145.0,
+    "distance_max_km": 145.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
     "status": "open",
@@ -5962,7 +5962,7 @@
     "distance_max_km": 45.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
-    "status": "open",
+    "status": "postponed",
     "organizer": "Organización oficial",
     "url": "https://welcu.com/demaria/desafiosubaru",
     "registration_url": "https://welcu.com/demaria/desafiosubaru",
@@ -6515,7 +6515,7 @@
     ],
     "distance_min_km": 78.0,
     "distance_max_km": 78.0,
-    "elevation_gain_m": 0,
+    "elevation_gain_m": 1819,
     "price_type": "paid",
     "status": "open",
     "organizer": "Conquista Volcán Osorno",
@@ -7404,10 +7404,11 @@
     "commune": "Hualañé",
     "location": "Hualañé, Región Maule",
     "distances": [
-      "Ver bases"
+      "46 km",
+      "29 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
+    "distance_min_km": 29.0,
+    "distance_max_km": 46.0,
     "elevation_gain_m": 0,
     "price_type": "paid",
     "status": "open",
@@ -7632,6 +7633,36 @@
     "source": "tusdesafios",
     "lat": -38.7359,
     "lng": -72.5904,
+    "geo": "commune"
+  },
+  {
+    "id": "race-across-south-america-edicion-piloto-2027",
+    "name": "Race Across South America – Edición piloto",
+    "date": "2027-03-02",
+    "end_date": "2027-03-02",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "V",
+    "region_name": "Valparaíso",
+    "commune": "Viña del Mar (punto exacto por anunciar)",
+    "location": "Viña del Mar (punto exacto por anunciar), Región Valparaíso",
+    "distances": [
+      "2350 km"
+    ],
+    "distance_min_km": 2350.0,
+    "distance_max_km": 2350.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/race-across-south-america-edicion-piloto-2027",
+    "registration_url": "https://www.ticketsports.com.br/e/+RACE+ACROSS+SOUTH+AMERICA+-+EDI%C3%87%C3%83O+PILOTO-86944",
+    "description": "La edición piloto de Race Across South America parte desde Viña del Mar, Región de Valparaíso, en marzo de 2027. El desafío de ultraciclismo non-stop...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -33.0244,
+    "lng": -71.5518,
     "geo": "commune"
   },
   {
@@ -8637,16 +8668,17 @@
     "disciplines": [
       "MTB"
     ],
-    "region": null,
-    "region_name": null,
+    "region": "VII",
+    "region_name": "Maule",
     "commune": "Pencahue",
-    "location": "Pencahue",
+    "location": "Pencahue, Región Maule",
     "distances": [
-      "Ver bases"
+      "51 km",
+      "34 km"
     ],
-    "distance_min_km": null,
-    "distance_max_km": null,
-    "elevation_gain_m": 0,
+    "distance_min_km": 34.0,
+    "distance_max_km": 51.0,
+    "elevation_gain_m": 550,
     "price_type": "paid",
     "status": "open",
     "organizer": "Club Thunderbike",
@@ -8655,7 +8687,9 @@
     "description": "DESAFÍO CERRO GRANDE CROSSCOUNTRY MARATÓN 2027 El Club de Ciclismo de Montaña Thunder Bike, fundado el 16 de junio de 1998 en la ciudad de Talca, tiene el agrado de invitar a toda la comunidad ciclista a participar en el Desafío Cerro Grande XCM 2026, que se llevará a cabo el domingo 13 de diciembre de 2026 en la comuna de Pencahue, provincia de Talca, Región del Maule. Acontinuación, se presentan las bases oficiales que regirán el desarrollo de esta competencia. ANTECEDENTES GENERALES •Nombre…",
     "featured": false,
     "source": "guca",
-    "location_unverified": true
+    "lat": -35.39617,
+    "lng": -71.79937,
+    "geo": "geocoded"
   },
   {
     "id": "serie-continental-uci-downhill-santiago-2027",
