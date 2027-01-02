@@ -5697,6 +5697,36 @@
     "geo": "geocoded"
   },
   {
+    "id": "frutiloops-200k-2027",
+    "name": "Frutiloops 200K",
+    "date": "2027-01-04",
+    "end_date": "2027-01-17",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "X",
+    "region_name": "Los Lagos",
+    "commune": "Frutillar",
+    "location": "Frutillar, Región Los Lagos",
+    "distances": [
+      "200 km"
+    ],
+    "distance_min_km": 200.0,
+    "distance_max_km": 200.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/frutiloops-200k-2027",
+    "registration_url": "https://brevet.cl/eventos/frutiloops",
+    "description": "Frutiloops 200K es una de las cuatro brevets autogestionadas de Brevet Chile en Frutillar, Región de Los Lagos. La ventana para realizar los 200K es del 4 al...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -41.1278,
+    "lng": -73.0489,
+    "geo": "commune"
+  },
+  {
     "id": "bikepacking-odisea-caleta-condor-2027",
     "name": "Bikepacking Odisea Caleta Cóndor",
     "date": "2027-01-06",
@@ -6408,6 +6438,36 @@
     "geo": "commune"
   },
   {
+    "id": "frutiloops-300k-2027",
+    "name": "Frutiloops 300K",
+    "date": "2027-01-18",
+    "end_date": "2027-01-31",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "X",
+    "region_name": "Los Lagos",
+    "commune": "Frutillar",
+    "location": "Frutillar, Región Los Lagos",
+    "distances": [
+      "300 km"
+    ],
+    "distance_min_km": 300.0,
+    "distance_max_km": 300.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/frutiloops-300k-2027",
+    "registration_url": "https://brevet.cl/eventos/frutiloops",
+    "description": "Frutiloops 300K es una de las cuatro brevets autogestionadas de Brevet Chile en Frutillar, Región de Los Lagos. La ventana para realizar los 300K es del 18...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -41.1278,
+    "lng": -73.0489,
+    "geo": "commune"
+  },
+  {
     "id": "transandes-challenge-2027",
     "name": "TransAndes Challenge 2027 (MTB Etapas)",
     "date": "2027-01-18",
@@ -6559,37 +6619,6 @@
     "source": "bicineta",
     "lat": -39.85,
     "lng": -72.8333,
-    "geo": "commune"
-  },
-  {
-    "id": "valdivia-mtb-challenge-2027",
-    "name": "Valdivia Mtb Challenge",
-    "date": "2027-01-24",
-    "end_date": "2027-01-24",
-    "disciplines": [
-      "MTB"
-    ],
-    "region": "XIV",
-    "region_name": "Los Ríos",
-    "commune": "Valdivia",
-    "location": "Valdivia, Región Los Ríos",
-    "distances": [
-      "44 km",
-      "26 km"
-    ],
-    "distance_min_km": 26.0,
-    "distance_max_km": 44.0,
-    "elevation_gain_m": 0,
-    "price_type": "paid",
-    "status": "open",
-    "organizer": "Bicineta / Organización Local",
-    "url": "http://www.valdiviamtbchallenge.cl/",
-    "registration_url": "http://www.valdiviamtbchallenge.cl/",
-    "description": "La carrera más salvaje del sur de Chile 🚵‍♂️",
-    "featured": false,
-    "source": "bicineta",
-    "lat": -39.8142,
-    "lng": -73.2459,
     "geo": "commune"
   },
   {
@@ -6838,6 +6867,36 @@
     "source": "tusdesafios",
     "lat": -36.827,
     "lng": -73.0503,
+    "geo": "commune"
+  },
+  {
+    "id": "frutiloops-400k-2027",
+    "name": "Frutiloops 400K",
+    "date": "2027-02-01",
+    "end_date": "2027-02-14",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "X",
+    "region_name": "Los Lagos",
+    "commune": "Frutillar",
+    "location": "Frutillar, Región Los Lagos",
+    "distances": [
+      "400 km"
+    ],
+    "distance_min_km": 400.0,
+    "distance_max_km": 400.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/frutiloops-400k-2027",
+    "registration_url": "https://brevet.cl/eventos/frutiloops",
+    "description": "Frutiloops 400K es una de las cuatro brevets autogestionadas de Brevet Chile en Frutillar, Región de Los Lagos. La ventana para realizar los 400K es del 1 al...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -41.1278,
+    "lng": -73.0489,
     "geo": "commune"
   },
   {
@@ -7328,6 +7387,36 @@
     "source": "organizer",
     "lat": -33.0472,
     "lng": -71.6127,
+    "geo": "commune"
+  },
+  {
+    "id": "frutiloops-600k-2027",
+    "name": "Frutiloops 600K",
+    "date": "2027-02-15",
+    "end_date": "2027-02-28",
+    "disciplines": [
+      "Ruta"
+    ],
+    "region": "X",
+    "region_name": "Los Lagos",
+    "commune": "Frutillar",
+    "location": "Frutillar, Región Los Lagos",
+    "distances": [
+      "600 km"
+    ],
+    "distance_min_km": 600.0,
+    "distance_max_km": 600.0,
+    "elevation_gain_m": 0,
+    "price_type": "paid",
+    "status": "open",
+    "organizer": "Organización oficial",
+    "url": "https://tusdesafios.com/events/frutiloops-600k-2027",
+    "registration_url": "https://brevet.cl/eventos/frutiloops",
+    "description": "Frutiloops 600K es una de las cuatro brevets autogestionadas de Brevet Chile en Frutillar, Región de Los Lagos. La ventana para realizar los 600K es del 15...",
+    "featured": false,
+    "source": "tusdesafios",
+    "lat": -41.1278,
+    "lng": -73.0489,
     "geo": "commune"
   },
   {
